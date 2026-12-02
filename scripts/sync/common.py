@@ -93,7 +93,7 @@ def unique_path(folder, filename, taken):
     """Avoid overwriting a different item that happens to share a title."""
     path = folder / filename
     stem, n = path.stem, 2
-    while str(path.relative_to(ROOT)) in taken:
+    while rel(path) in taken:
         path = folder / f"{stem} ({n}).md"
         n += 1
     return path
@@ -121,4 +121,5 @@ def write_if_changed(path, content):
 
 
 def rel(path):
-    return str(path.relative_to(ROOT))
+    """Repo-relative path with forward slashes, as stored in source_urls.json."""
+    return path.relative_to(ROOT).as_posix()

@@ -4,6 +4,11 @@ Every run re-pulls all published episodes, so corrections made on the website
 also reach the archive. Episodes whose transcript field is still empty are
 skipped and picked up on a later run.
 
+Each episode is matched to its existing file so it is updated, never
+duplicated: first by its Webflow item ID (stored in source_urls.json, so a
+changed slug or title doesn't matter), then by its website URL, and last by
+title, for older files that link somewhere else (e.g. YouTube).
+
 Field names are detected automatically. If detection picks the wrong field,
 set any of these environment variables (in .github/workflows/sync.yml) to the
 field slug shown in the run log:
@@ -12,6 +17,8 @@ field slug shown in the run log:
 """
 
 import os
+import re
+from pathlib import PurePosixPath
 
 from common import (
     DATA, ROOT, clean_text, frontmatter, get, html_to_md, norm_url,
@@ -25,6 +32,12 @@ FOLDER = DATA / "podcasts"
 
 
 HEADERS = {"accept": "application/json"}
+
+
+def title_key(text):
+    """A title reduced to letters and digits (and without a " (2)" suffix), for matching."""
+    text = re.sub(r"\s*\(\d+\)$", "", text or "")
+    return re.sub(r"[\W_]+", "", text.casefold())
 
 
 def api(path, **params):
@@ -115,21 +128,36 @@ def sync(index):
     guest_f = find_field(fields, "WEBFLOW_GUEST_FIELD", ["guest", "speaker"], {"PlainText"})
     print(f"  Using transcript={transcript_f} description={description_f} date={date_f} guest={guest_f}")
 
+    def item_url(item):
+        return f"{SITE_BASE}/{collection['slug']}/{item.get('fieldData', {}).get('slug')}"
+
+    live = [i for i in all_items(collection["id"]) if not (i.get("isDraft") or i.get("isArchived"))]
+    live_ids = {i["id"] for i in live}
+    live_urls = {norm_url(item_url(i)) for i in live}
+
+    by_id = {v["webflow_id"]: k for k, v in index.items() if v.get("webflow_id")}
     by_url = url_to_path(index)
+    # Podcast files that no live episode points to, by ID or URL. An episode
+    # with no other match adopts the one with the same title.
+    orphans = {
+        title_key(PurePosixPath(k).stem): k
+        for k, v in index.items()
+        if v["type"] == "podcast"
+        and v.get("webflow_id") not in live_ids
+        and norm_url(v["url"]) not in live_urls
+    }
     taken = set(index)
     added, updated, skipped = [], [], 0
 
-    for item in all_items(collection["id"]):
+    for item in live:
         data = item.get("fieldData", {})
-        if item.get("isDraft") or item.get("isArchived"):
-            continue
         transcript = html_to_md(data.get(transcript_f) or "")
         if len(transcript.split()) < 50:
             skipped += 1
             continue
 
         title = clean_text(data.get("name"))
-        url = f"{SITE_BASE}/{collection['slug']}/{data.get('slug')}"
+        url = item_url(item)
         date = (data.get(date_f) if date_f else None) or item.get("lastPublished") or item.get("createdOn") or ""
         meta = {
             "title": title,
@@ -139,13 +167,18 @@ def sync(index):
             "description": clean_text(data.get(description_f)) if description_f else "",
         }
 
-        existing = by_url.get(norm_url(url))
+        existing = (
+            by_id.get(item["id"])
+            or by_url.get(norm_url(url))
+            or orphans.pop(title_key(title), None)
+        )
         path = ROOT / existing if existing else unique_path(FOLDER, safe_filename(title), taken)
         if write_if_changed(path, frontmatter(meta) + transcript):
             (updated if existing else added).append(title)
-        index[rel(path)] = {"url": url, "type": "podcast"}
+        index[rel(path)] = {"url": url, "type": "podcast", "webflow_id": item["id"]}
         taken.add(rel(path))
         by_url[norm_url(url)] = rel(path)
+        by_id[item["id"]] = rel(path)
 
     print(f"  Podcasts: {len(added)} added, {len(updated)} updated, {skipped} skipped (no transcript yet)")
     return added

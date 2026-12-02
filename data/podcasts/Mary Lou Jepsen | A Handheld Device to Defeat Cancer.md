@@ -1,10 +1,16 @@
-Beatrice Erkers:
+---
+title: "Mary Lou Jepsen | A Handheld Device to Defeat Cancer"
+date: "2026-02-27"
+url: "https://www.existentialhope.com/podcasts/a-handheld-device-to-defeat-cancer"
+---
+
+**Beatrice Erkers:**
 This is the Existential Hope podcast, so I want to hear what your favorite positive vision of the future is. It can be as wild and as weird as possible—whatever comes to mind. It could even be just a technology.
 
-Mary Lou Jepsen:
+**Mary Lou Jepsen:**
 You asked this question—I think it was one of the ones you sent. I know you've spoken a bunch about telepathy, for example. That would be fun.
 
-I'd say this technology makes life better. There's a way of looking at all changes in history—James Burke wrote a book about it when I was coming up in the 70s called Connections—a way of looking at history where all changes are from technology. Now, handling technology is important, but killing technology and saying, "We don't want to know about it, we want to bury our heads in the sand" is a life I don't want to lead. So, the vision of the future for me, I suppose, is one where everybody can believe that learning and knowledge are interesting and are the way to make a better life.
+I'd say this technology makes life better. There's a way of looking at all changes in history—James Burke wrote a book about it when I was coming up in the 70s called *Connections*—a way of looking at history where all changes are from technology. Now, handling technology is important, but killing technology and saying, "We don't want to know about it, we want to bury our heads in the sand" is a life I don't want to lead. So, the vision of the future for me, I suppose, is one where everybody can believe that learning and knowledge are interesting and are the way to make a better life.
 
 In specifics, sure, if we can enable brain-computer interface, is that the end of war because we'd actually understand ourselves? Or is it our nature to want to control others, as many of them as possible? Is it the end of love? Is it the beginning of understanding? Can we do more together in a collaborative way? I mean, all of that will have to be worked through, and many people will try different government systems as that comes up.
 
@@ -12,7 +18,7 @@ But it could eliminate our loneliness and isolation. So there's this question of
 
 So, do we still want to understand how the brain works? Do we not want to understand how the brain works when mental disease and neurodegenerative disease take so many lives? By understanding how the brain works, in successive approximation, asymptotically getting to that understanding is interesting. But the brain and body are made of the same essential things, so let's not delete the body from it, because those have diseases and things that we could optimize as well. And they're connected by hormones, which are the only things that act at a distance, where the brain can communicate with the belly or the leg or what have you. And the nerves run down, of course, the long nerves.
 
-There's all this fear. It’s in basically every movie I've ever seen about it. And yet there's so little done on what we could be capable of if we could communicate better. And there's a belief that we should be able to communicate better if we could communicate with higher bandwidth than speech or text. So why not try it, since we have to do it anyway to cure mental disease and neurodegenerative disease?
+There's all this fear. It’s in basically every movie I've ever seen about it. And yet there's so little done on what we could be capable of if we could communicate better. And there's a belief that we *should* be able to communicate better if we could communicate with higher bandwidth than speech or text. So why not try it, since we have to do it anyway to cure mental disease and neurodegenerative disease?
 
 Although, maybe it's nice to end with the words of the great Paul Allen, co-founder of Microsoft, with whom I talked about this a lot. He founded the Allen Institute for Brain Science. And he would say, "Mary Lou, there's five Nobel prizes just to understand how a neuron works. We're not going to get there." And I was like, "Paul, you go win those five Nobel prizes. I can use a cell phone without understanding how a transistor works or how quantum works." So there are things that you can do with it that could be quite powerful.
 
@@ -28,10 +34,10 @@ Have discussions with them. The NeuroRights Foundation is a pretty interesting o
 
 We can have all those discussions, but there's this notion that it's all over. The reason Openwater is called Openwater came from an essay by Peter Gabriel, who's an investor and actually put in sweat equity in the starting of Openwater. He wrote an essay about the future of brain-computer interface, basically saying we have to take swimming lessons to learn about our thoughts flowing like water, and that they will flow everywhere to everybody, and how will we learn to deal with that? It's something we need to learn to deal with, but it's inevitable. It enables interspecies communication. It enables us to understand each other and language and culture and so forth, or at least start to get at that. There'll be misunderstandings, there always are.
 
-It's funny. Jason Pontin, when I told him about it, thought it would be the end of love—that you need secrecy to be really in love. Which I thought, really? Do you think so? He was the former editor-in-chief of MIT Technology Review. But I remember doing a podcast with Fox News and the guy, Greg Gutfeld, he said that he thought it would be the end of war, because we'd understand each other. A Fox News guy. Really? I think we'll probably find some way to have war anyway, sadly. But that would be great. That's a nice vision.
+It's funny. Jason Pontin, when I told him about it, thought it would be the end of love—that you need secrecy to be really in love. Which I thought, really? Do you think so? He was the former editor-in-chief of *MIT Technology Review*. But I remember doing a podcast with Fox News and the guy, Greg Gutfeld, he said that he thought it would be the end of war, because we'd understand each other. A Fox News guy. Really? I think we'll probably find some way to have war anyway, sadly. But that would be great. That's a nice vision.
 
-Beatrice Erkers:
+**Beatrice Erkers:**
 I think it's a nice vision, and maybe a nice vision to wrap up this interview. Because I think a bottleneck in a lot of the things we've been talking about is human nature itself—the challenges in communication, biases, and so on. There are obviously a lot of challenges to having your thoughts open to everyone. But what I think is really exciting are the applications of neurotech and how they could perhaps expand empathy and things like that. The "end of war" point is a nice one to end on. Fingers crossed.
 
-Mary Lou Jepsen:
+**Mary Lou Jepsen:**
 Yes, empathy is what it can enable. And also being able to step into somebody's shoes. Can we get into somebody else's brain? That would enable that, too. I did that with hormones after my surgery. I tried the dosage of a guy in his 20s, and my gosh, I couldn't handle it. It was really tough. But I got along with guys a lot better after that. I was angry all the time, I thought about sex constantly, and—as a positive—I was the smartest person in the entire world. Of course, I got the dosage wrong; you guys aren't really like that. But it gave me this understanding of why teenage guys, or at least it seemed to me, behave like that.
