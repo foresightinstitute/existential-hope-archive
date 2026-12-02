@@ -1,4 +1,10 @@
-Beatrice Erkers [00:00:00] Welcome to another episode of the Existential Hope Podcast. I'm your host, Beatrice Erkers, and I co-host this podcast along with Allison Duettmann. This is a podcast where we explore visionary ideas and talk to the people who are driving change at the very forefront of science and technology.
+---
+title: "Adam Marblestone | Solving Science’s Biggest Gaps"
+date: "2026-03-17"
+url: "https://www.existentialhope.com/podcasts/adam-marblestone"
+---
+
+**Beatrice Erkers [00:00:00]** Welcome to another episode of the Existential Hope Podcast. I'm your host, Beatrice Erkers, and I co-host this podcast along with Allison Duettmann. This is a podcast where we explore visionary ideas and talk to the people who are driving change at the very forefront of science and technology.
 
 [00:00:15] Today, I'm very happy to say we're joined by a really incredible guest, namely Adam Marblestone.
 
@@ -10,7 +16,7 @@ Beatrice Erkers [00:00:00] Welcome to another episode of the Existential Hope Po
 
 [00:01:06] Now let's welcome Adam Marblestone to the Existential Hope Podcast.
 
-Allison Duettmann [00:01:10] Hi everyone. Welcome to Foresight’s Existential Hope podcast. We are delighted to have Adam Marblestone here today. I think Adam, I was trying to think back of how I first came across your work or you. And I think it's because you wrote a workshop report on a positional chemistry workshop that was really going into a lot of depth in terms of what has happened in nanotechnology recently, but not only recently, but also in the past and what we can do to possibly speed that up.
+**Allison Duettmann [00:01:10]** Hi everyone. Welcome to Foresight’s Existential Hope podcast. We are delighted to have Adam Marblestone here today. I think Adam, I was trying to think back of how I first came across your work or you. And I think it's because you wrote a workshop report on a positional chemistry workshop that was really going into a lot of depth in terms of what has happened in nanotechnology recently, but not only recently, but also in the past and what we can do to possibly speed that up.
 
 [00:01:34] And I was very excited about that given Foresight's obvious history in nanotechnology and reached out to you. I think pretty much that was maybe the first time we were in touch, but since then, obviously you've been very much revolutionizing the field of meta science through the work on focused research organizations.
 
@@ -18,7 +24,7 @@ Allison Duettmann [00:01:10] Hi everyone. Welcome to Foresight’s Existential H
 
 [00:02:07] So thanks a lot for that. I'm really happy to have you here now. Maybe you could just start by giving a little bit of an intro to you, because I think it's interesting that you started out really very much in the nitty-gritty of a scientific discipline and then took it all meta eventually. So how you got to where you are.
 
-Adam Marblestone [00:02:22] Thanks a lot for that. And yeah, it's hopefully just the beginning. Yeah.
+**Adam Marblestone [00:02:22]** Thanks a lot for that. And yeah, it's hopefully just the beginning. Yeah.
 
 [00:02:25] So I'm co-founder and CEO of a nonprofit called Convergent Research, and we think of ourselves as a science studio. So we're best known for creating this category of projects called focused research organizations that probably we'll talk about, but we're interested in enabling researchers to work on problems where essentially, you're building a piece of infrastructure for the scientific process itself. There are many different types of problems that the FROs can apply to, but a major category is scientific infrastructure. Think about the Hubble Space Telescope, that is not really a product in the traditional sense, but it is a system that had to be engineered.
 
@@ -34,13 +40,13 @@ Adam Marblestone [00:02:22] Thanks a lot for that. And yeah, it's hopefully just
 
 [00:04:44] It made sense to divide the labor and professionalize the labor in a different way. And that's what led us to the focused research organizations, maybe most directly through brain mapping and connectomics is what led us to it. But in retrospect, a lot of the other problems in biomolecular engineering and stuff also have, some of them have that character also.
 
-Allison Duettmann [00:05:02] Okay. Wonderful.
+**Allison Duettmann [00:05:02]** Okay. Wonderful.
 
 [00:05:03] Maybe we can dig a little bit into what these focused research organizations are. I know that for example, on the Convergent website, you guys do have a pretty good diagram, but maybe you could elucidate a little bit. What are they? Why are they interesting? And especially, I think, how do they differ from traditional organizations that we've known?
 
 [00:05:18] Why do we need this kind of new organization now?
 
-Adam Marblestone [00:05:20] Yeah. So I think of them as a critical mass of the right people multiplied by a critical mass of time and support to build a very well-defined thing that the market would not support you building as a traditional for-profit startup, right? So in some ways you can think of them as sort of like nonprofit deep tech startups.
+**Adam Marblestone [00:05:20]** Yeah. So I think of them as a critical mass of the right people multiplied by a critical mass of time and support to build a very well-defined thing that the market would not support you building as a traditional for-profit startup, right? So in some ways you can think of them as sort of like nonprofit deep tech startups.
 
 [00:05:39] I actually think there's a lot of room for experimentation on all sorts of aspects of this. How is this set up legally? How is this set up structurally financially? Convergent Research has particular ways that we started doing this, where we have a parent nonprofit and each of the individual FROs is a subsidiary LLC entity that kind of packages people and resources and could then be repackaged after the FRO in different ways, depending on what happens, but they live during the FRO itself within the parent nonprofit, which also provides a kind of back office support structure as well.
 
@@ -54,11 +60,11 @@ Adam Marblestone [00:05:20] Yeah. So I think of them as a critical mass of the r
 
 [00:07:26] But then these are often creating some kind of public good. So it might be an open-source data set. It might be a tool that other researchers will use. In some cases, they're also capturing IP. In some cases, those things will also spin off into companies, but there's often a major open-source public goods component.
 
-Allison Duettmann [00:07:41] And I guess since I just remember, I think the first time when you guys discussed FROs or FROs at least in the Foresight setting was like a few years ago on a seminar where you guys dug into the concept. And at that point it was still very much in the conceptualization stage or in the birthing stage.
+**Allison Duettmann [00:07:41]** And I guess since I just remember, I think the first time when you guys discussed FROs or FROs at least in the Foresight setting was like a few years ago on a seminar where you guys dug into the concept. And at that point it was still very much in the conceptualization stage or in the birthing stage.
 
 [00:07:57] And now here we are like a few years later and there are a bunch of FROs out there. Looking back from the first time when you discussed, at least in a Foresight setting, what have you learned in these few years, but also which FROs have come on the horizon? Is there another sector ripe for an FRO that you want to point out that other folks listening to this might be able to take on?
 
-Adam Marblestone [00:08:15] A couple of the things that we've learned that I'm excited about. I think the biggest objection that we got maybe circa 2020 kind of era of thinking about this before we had actually launched. Launched then they're still early, right? We still haven't gone through a full five-year cycle or beyond five-year cycle. It's all been happening pretty quickly.
+**Adam Marblestone [00:08:15]** A couple of the things that we've learned that I'm excited about. I think the biggest objection that we got maybe circa 2020 kind of era of thinking about this before we had actually launched. Launched then they're still early, right? We still haven't gone through a full five-year cycle or beyond five-year cycle. It's all been happening pretty quickly.
 
 [00:08:33] But the oldest one is about three years old.
 
@@ -90,9 +96,9 @@ Adam Marblestone [00:08:15] A couple of the things that we've learned that I'm e
 
 [00:12:26] I would just say neuroscience, how does the brain work, but maybe there's on the order of a handful of FROs for each of those. So that's about a hundred, the order of a hundred FROs that are needed, which is large, but not infinitely large actually.
 
-Allison Duettmann [00:12:41] So what do we get if we solve math?
+**Allison Duettmann [00:12:41]** So what do we get if we solve math?
 
-Adam Marblestone [00:12:42] What do we get if we solve math? Yeah, it's a good question. And there's obviously different definitions of exactly what that would mean. So the most minimal version is you just have an AI assistant helping the mathematicians and that would have implications in other fields, physics and so on. There's another level where you really can just say, here are my axioms.
+**Adam Marblestone [00:12:42]** What do we get if we solve math? Yeah, it's a good question. And there's obviously different definitions of exactly what that would mean. So the most minimal version is you just have an AI assistant helping the mathematicians and that would have implications in other fields, physics and so on. There's another level where you really can just say, here are my axioms.
 
 [00:12:58] I want you to prove P does not equal NP or whatever, some really hard thing. And it can just do that. There's another level where it can creatively suggest what is the theorem that you should be proving in the first place. I think what, not to overhype it, but I think what Lean is so far contributing to is the first of those two.
 
@@ -102,115 +108,81 @@ Adam Marblestone [00:12:42] What do we get if we solve math? Yeah, it's a good q
 
 [00:13:47] Can you create formal specifications of what an AI is or isn't allowed to do in some sort of very complex model. So this is a DARPA program within ARPA, for example, in the state of Omaha. Alejandro is also written about some related ideas, but can you have a sort of guaranteed safe AI
 
-[00:14:05]
-At least some versions of that would rely on having an incredibly complex software model of the system in which the AI might act or intervene. Then the question is, can you actually prove that the actions or interventions it suggests cannot lead to certain consequences? Can you prove something about an incredibly complicated software model? I don't know if that's possible, but I think it's an interesting research area. More generally, it raises the question: can you prove properties about really complicated software systems—verifiable software?
+**[00:14:05]**At least some versions of that would rely on having an incredibly complex software model of the system in which the AI might act or intervene. Then the question is, can you actually prove that the actions or interventions it suggests cannot lead to certain consequences? Can you prove something about an incredibly complicated software model? I don't know if that's possible, but I think it's an interesting research area. More generally, it raises the question: can you prove properties about really complicated software systems—verifiable software?
 
-Allison Duettmann [00:14:36]
-That's interesting. The first part of your answer reminded me of Sam Rodriguez's work at Future House. They recently launched a great AI tool that helps with bio and other scientific research.
+**Allison Duettmann [00:14:36]**That's interesting. The first part of your answer reminded me of Sam Rodriguez's work at Future House. They recently launched a great AI tool that helps with bio and other scientific research.
 
-[00:14:47]
-It can already predict or propose experiments. Similarly, Brain GPT, from Bradley Love, can digest neuroscience research and suggest experiments. In some cases, it predicts experimental outcomes better than researchers, though that depends on the experiment.
+**[00:14:47]**It can already predict or propose experiments. Similarly, Brain GPT, from Bradley Love, can digest neuroscience research and suggest experiments. In some cases, it predicts experimental outcomes better than researchers, though that depends on the experiment.
 
-[00:15:05]
-So, solving math problems could lead to provably safe AI with implications for AI safety. How does that connect with Arias and Damien's open agency architecture? Have you discussed this with Evan at Atlas Computing? I think he's working on secure software challenges.
+**[00:15:05]**So, solving math problems could lead to provably safe AI with implications for AI safety. How does that connect with Arias and Damien's open agency architecture? Have you discussed this with Evan at Atlas Computing? I think he's working on secure software challenges.
 
-Adam Marblestone [00:15:19]
-They’re not exactly the same challenge, but they’re closely related. Research progress on proving complex mathematical theorems, speeding up proof generation and verification, provides a testbed for AI systems generating software according to provable specifications.
+**Adam Marblestone [00:15:19]**They’re not exactly the same challenge, but they’re closely related. Research progress on proving complex mathematical theorems, speeding up proof generation and verification, provides a testbed for AI systems generating software according to provable specifications.
 
-[00:15:47]
-This has big implications for cybersecurity and AI safety. Testing software against individual cases will always miss some scenarios. If you can prove software properties, that’s a game changer. The infrastructure of AI generating, verifying proofs, and creating code that meets those proofs is critical.
+**[00:15:47]**This has big implications for cybersecurity and AI safety. Testing software against individual cases will always miss some scenarios. If you can prove software properties, that’s a game changer. The infrastructure of AI generating, verifying proofs, and creating code that meets those proofs is critical.
 
-Allison Duettmann [00:16:20]
-I see the potential for computer security, but for AI safety, isn’t it hard to formalize everything in a dynamic, constantly changing world? Are there other steps I’m missing?
+**Allison Duettmann [00:16:20]**I see the potential for computer security, but for AI safety, isn’t it hard to formalize everything in a dynamic, constantly changing world? Are there other steps I’m missing?
 
-Adam Marblestone [00:16:30]
-I don’t have a complete answer to that. It comes back to scientific infrastructure. We don’t need to be completely sold on this as the sole approach to real-world AI safety. Along the way, it helps mathematicians.
+**Adam Marblestone [00:16:30]**I don’t have a complete answer to that. It comes back to scientific infrastructure. We don’t need to be completely sold on this as the sole approach to real-world AI safety. Along the way, it helps mathematicians.
 
 [00:16:38] Speaker 4: Yeah, and I don't have a complete answer to that question. So that's why when you ask what you got, this is, I think, coming back to the question of scientific infrastructure, right?
 
-‍
-
 [00:16:45] It would be one thing to say we have to be absolutely sold that this is definitely the approach to all real-world AI safety, and that's the only reason why we're doing it. But we also get to help mathematicians along the way. And so, if you can find these bottleneck points, it turns out that writing down proofs on paper and not having a way of actually verifying them has turned out to be a bottleneck that affects these different fields.
-
-‍
 
 [00:17:05] But yeah, I think there are many different versions, and some of the versions on the AI safety application, as I'm understanding it, wouldn’t necessarily rely as much on actual formal verification or proof. They might rely on a model that is trying to infer how likely it is that various outcomes can occur, but that model being separate from the agent model that's actually proposing the actions. Having these separations, where you have the AI scientists estimating how likely it is that certain conditions are violated, is important. But it all depends—can the AI come up with the specifications itself? What the safety spec is? Can it determine what you need to prove? How do you prove that?
 
-‍
-
 [00:17:44] So there's a lot there, but it all depends on AI accelerating in some significant way for it to be meaningful.
 
-‍
+**Allison Duettmann** [00:17:45]: And I guess, can it do that in a way that we can prove is safe itself?
 
-Allison Duettmann [00:17:45]: And I guess, can it do that in a way that we can prove is safe itself?
+**Adam Marblestone** [00:17:48]: Yeah.
 
-‍
+**Allison Duettmann** [00:17:49]: Okay. But no, you don’t have to solve all of AS. Anyway—
 
-Adam Marblestone [00:17:48]: Yeah.
-
-‍
-
-Allison Duettmann [00:17:49]: Okay. But no, you don’t have to solve all of AS. Anyway—
-
-‍
-
-Adam Marblestone [00:17:52]: It turns out that’s a FRO that is in math. We are trying to select these as examples of something where there’s a missing piece of scientific infrastructure, but also where there’s this long-tail possibility that if you make that infrastructure, it could have much larger implications.
-
-‍
+**Adam Marblestone** [00:17:52]: It turns out that’s a FRO that is in math. We are trying to select these as examples of something where there’s a missing piece of scientific infrastructure, but also where there’s this long-tail possibility that if you make that infrastructure, it could have much larger implications.
 
 [00:18:05] It’s great if it helps some math grad students verify their proofs and write their papers. It’s really great if it is a part of AI safety that wasn’t otherwise accessible, and by building the infrastructure, you end up somewhere on that spectrum of outcomes.
 
-‍
+**Allison Duettmann** [00:18:17]: Even if we can help a little bit with computer security, that would be amazing. That would be a very different world and very much worthwhile doing—and math, probably, very much.
 
-Allison Duettmann [00:18:17]: Even if we can help a little bit with computer security, that would be amazing. That would be a very different world and very much worthwhile doing—and math, probably, very much.
+**Adam Marblestone** [00:18:25]: Yeah, and interesting that even though it is so important, these are not infrastructures that are necessarily being built by the private sector or by the sort of government-backed science establishment.
 
-‍
+**Allison Duettmann** [00:18:35]: Yeah, unfortunately, very much not.
 
-Adam Marblestone [00:18:25]: Yeah, and interesting that even though it is so important, these are not infrastructures that are necessarily being built by the private sector or by the sort of government-backed science establishment.
+**Future Directions and Collaborations**
 
-‍
+**Allison Duettmann [00:18:38]:** Is there any other field, for example, for someone listening to the podcast afterwards, are there any areas that you want to direct them to, or any specific requests for FRO proposals? Or are you mostly guided by what is being proposed to you? How does that process work?
 
-Allison Duettmann [00:18:35]: Yeah, unfortunately, very much not.
+**Adam Marblestone [00:18:54]:** Yeah, that's a great question. It's a very multi-sided thing. We interact with people we think have a sense of what some of these bottlenecks are across different fields. We also have an open ability for people to propose to us. We interact with funders to align on what the interests are.
 
-‍
-
-Future Directions and Collaborations
-
-‍
-
-Allison Duettmann [00:18:38]: Is there any other field, for example, for someone listening to the podcast afterwards, are there any areas that you want to direct them to, or any specific requests for FRO proposals? Or are you mostly guided by what is being proposed to you? How does that process work?
-
-Adam Marblestone [00:18:54]: Yeah, that's a great question. It's a very multi-sided thing. We interact with people we think have a sense of what some of these bottlenecks are across different fields. We also have an open ability for people to propose to us. We interact with funders to align on what the interests are.
-
-Sometimes we host fellows or workshops to more directly generate the thinking. There are things at many different stages. In some cases, someone already has a roadmap for the FRO or something close to it. For example, we have one on single-cell proteomics that launched at the beginning of 2023. In 2018, that group wrote a paper called Transformative Opportunities for Single-Cell Proteomics, which outlined what needed to be done, but they lacked the organization or funding to do it.
+Sometimes we host fellows or workshops to more directly generate the thinking. There are things at many different stages. In some cases, someone already has a roadmap for the FRO or something close to it. For example, we have one on single-cell proteomics that launched at the beginning of 2023. In 2018, that group wrote a paper called *Transformative Opportunities for Single-Cell Proteomics*, which outlined what needed to be done, but they lacked the organization or funding to do it.
 
 In other cases—and this is something I'm excited about—by sending out the "bat signal" that it's possible to do an FRO, we encourage people to think more about FRO-shaped ideas in the first place, eliciting new concepts. Sometimes we directly say, "We want you to write this white paper because we know you can," or "We want this group to come together and do a workshop to generate that thinking." Sending out the signal also surfaces ideas that might not have been sitting on the shelf.
 
-Allison Duettmann [00:20:16]: I think that’s a really great point. It used to be, after our technical workshops, people would ask, "Could this become a company? Could any of this become a nonprofit?" Now the question is, "Could this become an FRO?" The question has changed.
+**Allison Duettmann [00:20:16]:** I think that’s a really great point. It used to be, after our technical workshops, people would ask, "Could this become a company? Could any of this become a nonprofit?" Now the question is, "Could this become an FRO?" The question has changed.
 
 While other organizational structures are still worthwhile, people are really embracing the FRO concept and taking it into the field. They’re not just pattern-matching projects into that structure; they’re also thinking more ambitiously. Previously, they had only a few organizational structures in mind when considering what they could be doing. Now, with living, breathing FROs out there, it’s no longer just a concept, and people’s thinking is shifting dramatically.
 
-Adam Marblestone [00:21:03]: I think it’s great if that mindset can back-propagate. There’s a more general question about scientific roadmapping: how do you figure out the steps, tools, and infrastructure experiments needed along a certain path? In many fields, particularly where the perception is that the problem is farther out, it’s hard to generate that roadmapping.
+**Adam Marblestone [00:21:03]:** I think it’s great if that mindset can back-propagate. There’s a more general question about scientific roadmapping: how do you figure out the steps, tools, and infrastructure experiments needed along a certain path? In many fields, particularly where the perception is that the problem is farther out, it’s hard to generate that roadmapping.
 
 Having the concrete question—"What would the FRO be?"—can help, even if it doesn’t literally lead to an FRO. It gets people to spend thought cycles on the idea. People are so busy, using up their energy competing along other dimensions—getting the next grant proposal, pitching VCs, or making experiments work in the lab. Unless there’s an incentive or encouragement, it’s hard for them to dedicate time to thinking about alternative outputs. The FRO shape contributes to that.
 
 That’s not to say it’s the only shape. I like what Spectec is doing with their Brains accelerator. If it’s just a startup, fine—you’ll find out it’s just a startup. If it’s an academic project, others can handle that. But it could be an FRO, a pitch for an ARPA program, or something entirely new. ARPA programs are coordinated research efforts, but they’re different. These diverse outputs are all valuable.
 
-Allison Duettmann [00:22:37]: Applications for the next Brains cohort are open now, for anyone interested. Spectec is one option for people who want to think more ambitiously about their career or the problems they want to tackle.
+**Allison Duettmann [00:22:37]:** Applications for the next Brains cohort are open now, for anyone interested. Spectec is one option for people who want to think more ambitiously about their career or the problems they want to tackle.
 
 In recent years, other organizations have emerged, like ARIA, Futurehouse, the Arc Institute, Astera, Arcadia, and others. They’re all working on ambitious science and technology problems—funding them, creating fellowships, and more.
 
 Looking at this broader ecosystem, how has it evolved in the past few years? Are there collaborations between these organizations to raise the bar for scientific problem-solving?
 
-Adam Marblestone [00:23:27]: Yes, and there are even other categories, like billionaire-backed startups or highly speculative FRO-like projects structured as startups.
+**Adam Marblestone [00:23:27]:** Yes, and there are even other categories, like billionaire-backed startups or highly speculative FRO-like projects structured as startups.
 
-Allison Duettmann [00:23:36]: Oh, yep.
+**Allison Duettmann [00:23:36]:** Oh, yep.
 
-Adam Marblestone [00:23:37]: And. I think that's also very valid and there's some very exciting examples of that Cradle working on a large volume of verification. So these are all, it's not entirely clear what the cause and effect is.
+**Adam Marblestone [00:23:37]:** And. I think that's also very valid and there's some very exciting examples of that Cradle working on a large volume of verification. So these are all, it's not entirely clear what the cause and effect is.
 
-The Role of ARPA in Scientific Collaboration
+**The Role of ARPA in Scientific Collaboration**
 
-Adam Marblestone [00:23:47]: Some of it is frustration due to COVID. Some of it is financial dynamics in different fields like crypto in terms of funders, people encouraging each other to do these types of projects.
+**Adam Marblestone [00:23:47]:** Some of it is frustration due to COVID. Some of it is financial dynamics in different fields like crypto in terms of funders, people encouraging each other to do these types of projects.
 [00:23:57] So we are trying to nucleate as much collaboration as possible. So I think it's great if a sort of FRO creation studio, if you will, like us could act in a way that helps an ARPA agency, let's say, to create the performers that it needs. So this is actually part of the motivation for the FRO model is actually even in neuroscience and connectomics.
 [00:24:18] Some academic groups did have ARPA funding. In this case, it was from IARPA, the intelligence ARPA, to do connectomics research. But the challenges of having a sort of distributed multi lab collaboration, the ARPA toolkit was mostly being able to write checks to these individual distributed actors. What if we could get them all under one roof and even more focused than what the ARPA incentivization of a collaboration And ARPA agencies also historically in different fields, they rely a lot on more like project creation or sort of contracting entities.
 
@@ -220,23 +192,23 @@ Adam Marblestone [00:23:47]: Some of it is frustration due to COVID. Some of it 
 
 [00:25:29] Digitizing brains or something that's okay. Who's your contractor? And so maybe we could create a FRO for that. We're also trying to back propagate this more into the early stage thinking with the spec tech brains program. And we're trying to create a routing network of some kind. So if someone comes to us and maybe we don't have anyone who would fund that as an FRO, but maybe we think somebody would fund that as a billionaire backed startup, or maybe they should go apply to be an ARPA HPM. To the degree that these organizations interact, everybody who shows up in one place can end up somewhere good at the end, we definitely want to encourage that.
 
-Allison Duettmann [00:26:01]: That is almost a job title in itself. Someone who's just making sure that the inter org paths are unblocked.
+**Allison Duettmann [00:26:01]:** That is almost a job title in itself. Someone who's just making sure that the inter org paths are unblocked.
 
-Adam Marblestone [00:26:08]: You all are having a role in that too, which is definitely appreciated.
+**Adam Marblestone [00:26:08]:** You all are having a role in that too, which is definitely appreciated.
 
-Allison Duettmann [00:26:12]: It's a small one for sure. But I think one, one bit that I also do want to know is if you think ahead, because you already mentioned a little bit in terms of numbers of FROs that are possibly out there, how many FROs do you think you guys can churn out in the next five years?
+**Allison Duettmann [00:26:12]:** It's a small one for sure. But I think one, one bit that I also do want to know is if you think ahead, because you already mentioned a little bit in terms of numbers of FROs that are possibly out there, how many FROs do you think you guys can churn out in the next five years?
 
-Adam Marblestone [00:26:27]: We've been going at a rate of a few a year, I think, as I was saying, I think that there's maybe on the order of 100 or so in a kind of in a given kind of snapshot of science, obviously, in 10 years, the world will have changed a lot and so on. But if you imagine a sort of over a rough decade, it's – It would be great for the world to do on the order of a hundred, I think, I'm not sure exactly how that compares to how many ARPA programs does a given ARPA office do or something like that, but it's not totally out of the realm. If you also just add this up numerically, it's like a few billion dollars, which is a lot, but it's also, there are individual people who could just do that in a more discretionary way. And compared to the government science budget, it's actually not that huge. Yeah. So maybe you want the world to be able to be launching more than the order of 10 a year. Whereas right now we've been doing two or three.
+**Adam Marblestone [00:26:27]:** We've been going at a rate of a few a year, I think, as I was saying, I think that there's maybe on the order of 100 or so in a kind of in a given kind of snapshot of science, obviously, in 10 years, the world will have changed a lot and so on. But if you imagine a sort of over a rough decade, it's – It would be great for the world to do on the order of a hundred, I think, I'm not sure exactly how that compares to how many ARPA programs does a given ARPA office do or something like that, but it's not totally out of the realm. If you also just add this up numerically, it's like a few billion dollars, which is a lot, but it's also, there are individual people who could just do that in a more discretionary way. And compared to the government science budget, it's actually not that huge. Yeah. So maybe you want the world to be able to be launching more than the order of 10 a year. Whereas right now we've been doing two or three.
 
-Allison Duettmann [00:27:13]: I'm hoping that a bunch of other funders get inspired by this and join the efforts.
+**Allison Duettmann [00:27:13]:** I'm hoping that a bunch of other funders get inspired by this and join the efforts.
 
-Adam Marblestone [00:27:17]: Yeah, me too.
+**Adam Marblestone [00:27:17]:** Yeah, me too.
 
-Challenges and Opportunities in Nanotechnology
+**Challenges and Opportunities in Nanotechnology**
 
-Allison Duettmann [00:27:18]: Maybe my last question on my end, given that we have such a long-standing history in nanotech, and that also how, like the topic over which we first met. What do you think that field in particular needs to progress faster? Are there any projects in the nanotechnology realm in the broader one that you're excited about? I think you really like champion this concept of a molecular 3D printer, but yeah, is there anything that you're excited about in terms of nanotechnology progress that could be soon on the horizon or is like already emerging? that you want to point out?
+**Allison Duettmann** [00:27:18]: Maybe my last question on my end, given that we have such a long-standing history in nanotech, and that also how, like the topic over which we first met. What do you think that field in particular needs to progress faster? Are there any projects in the nanotechnology realm in the broader one that you're excited about? I think you really like champion this concept of a molecular 3D printer, but yeah, is there anything that you're excited about in terms of nanotechnology progress that could be soon on the horizon or is like already emerging? that you want to point out?
 
-Adam Marblestone [00:27:46]: Yeah, I think it still needs a bit of an exploratory approach.
+**Adam Marblestone** [00:27:46]: Yeah, I think it still needs a bit of an exploratory approach.
 
 [00:27:50] The broadest answer I think is that it needs and has needed for a few decades, more ARPA style coordinated research program type approaches. And there can be several of those within a given broader field, but I think the ARPA mechanism can work really well in the early stages of something because it also pulls the thinking of the researchers with an FRO, they can interact a lot with it and collaborate with the outside community and drive a lot of change, but it's often more about buckling down and solving them.
 
@@ -261,27 +233,27 @@ Adam Marblestone [00:27:46]: Yeah, I think it still needs a bit of an explorator
 [00:31:25] So even though we have actually these breakthroughs like DNA origami or implosion fabrication, it doesn't mean that we suddenly replace Intel. It also doesn't mean that vaccines or other biologic drugs that are created in this way are going to replace more traditional vaccines or things like that. And basically you need ARPA programs where you are allowing that the output of that ARPA program is another ARPA program.
 [00:31:46] Basically it's helping you spec. So you need a few iterations of a few parallel ARPA programs. And I think you actually make enormous progress on 3d printing, positional chemistry, more Lego, digital protein assembly, chip scale, bio-templated chips. It's just, everybody has a more near-term problem that they're worried about that is distracting them from working on nanotechnology at the level that they should.
 
-Allison Duettmann [00:32:07]: Yeah. As it's often the case with the general-purpose technology that would unlock many other fields. Thanks. That was a really, I think, neat summary of the field. And if anyone in the upper well was listening to this, you guys know what a great waterfall of upwards for this particular topic.
+**Allison Duettmann** [00:32:07]: Yeah. As it's often the case with the general-purpose technology that would unlock many other fields. Thanks. That was a really, I think, neat summary of the field. And if anyone in the upper well was listening to this, you guys know what a great waterfall of upwards for this particular topic.
 
-Adam Marblestone [00:32:19]: Yeah. And that only adds up to a large, but not a totally unreasonable amount of money.
+**Adam Marblestone** [00:32:19]: Yeah. And that only adds up to a large, but not a totally unreasonable amount of money.
 
-Allison Duettmann [00:32:24]: Great. Totally unreasonable. Not to take that. And that's my part of the podcast.
+**Allison Duettmann** [00:32:24]: Great. Totally unreasonable. Not to take that. And that's my part of the podcast.
 
-Exploring Existential Hope
+**Exploring Existential Hope**
 
-Allison Duettmann [00:32:28]: I hand it over to Beatrice to dig in a little bit more into the existential hope part.
+**Allison Duettmann [00:32:28]:** I hand it over to Beatrice to dig in a little bit more into the existential hope part.
 
-Beatrice Erkers [00:32:31]: Yeah, I have a bit more. We call the Existential Hope Program our North Star. So it's like the question of why are we working to develop all of these technologies? And so that's why I'm very curious to hear your thoughts on. So I'll just start with asking, would you say that you're positive or optimistic about the future? And if you are, have you always been? Like what made you, was there any particular event that shifted your perspective on this?
+**Beatrice Erkers [00:32:31]:** Yeah, I have a bit more. We call the Existential Hope Program our North Star. So it's like the question of why are we working to develop all of these technologies? And so that's why I'm very curious to hear your thoughts on. So I'll just start with asking, would you say that you're positive or optimistic about the future? And if you are, have you always been? Like what made you, was there any particular event that shifted your perspective on this?
 
-Adam Marblestone [00:32:57]: I think. Down back to the sort of deep prehistory of reading things as a teenager, I think I think I'm probably most aligned with what Vitalik Buterin, but also the DIAC kind of framework, not to say that there aren't huge problems and risks, but that the sort of toolkit of technology is actually so powerful that there is really a notion of creating defensive and effective systems. And so I really like the idea of defensive systems. It doesn't mean it automatically works out this way. I think there are things that can be offense biased rather than defense bias. But if we can recognize that and create systems at the right scales, yeah, you can take the immune system as an inspiration. It doesn't always work, but it's a very powerful system. And so what, where are there. analogs of we need to build something like an immune system. And that unfortunately, I think is something where if in some sense, the concern is that we get too good at making technology, then we should also be very good at making these immune systems. If we're really taking that seriously, we should also be able to make very powerful immune systems. So that's my kind of, I'm sort of de/acc. That's the lever that I see at least given my background. Yeah.
+**Adam Marblestone [00:32:57]:** I think. Down back to the sort of deep prehistory of reading things as a teenager, I think I think I'm probably most aligned with what Vitalik Buterin, but also the DIAC kind of framework, not to say that there aren't huge problems and risks, but that the sort of toolkit of technology is actually so powerful that there is really a notion of creating defensive and effective systems. And so I really like the idea of defensive systems. It doesn't mean it automatically works out this way. I think there are things that can be offense biased rather than defense bias. But if we can recognize that and create systems at the right scales, yeah, you can take the immune system as an inspiration. It doesn't always work, but it's a very powerful system. And so what, where are there. analogs of we need to build something like an immune system. And that unfortunately, I think is something where if in some sense, the concern is that we get too good at making technology, then we should also be very good at making these immune systems. If we're really taking that seriously, we should also be able to make very powerful immune systems. So that's my kind of, I'm sort of de/acc. That's the lever that I see at least given my background. Yeah.
 
-Beatrice Erkers [00:33:55]: Yeah. Yeah. Yeah. Being like defensive acceleration ism, which is yeah – Love the concept. Also. It's really gotten some traction – lately, like from, I guess more like social aspect or seeing a more like deep tech future. Are there any, like if we move away from technology, are there any values that you think are really important for us to uphold as we continue to develop these technologies? I guess the DIAC. partly answers that, but is there anything else that you think we should keep in mind?
+**Beatrice Erkers [00:33:55]:** Yeah. Yeah. Yeah. Being like defensive acceleration ism, which is yeah – Love the concept. Also. It's really gotten some traction – lately, like from, I guess more like social aspect or seeing a more like deep tech future. Are there any, like if we move away from technology, are there any values that you think are really important for us to uphold as we continue to develop these technologies? I guess the DIAC. partly answers that, but is there anything else that you think we should keep in mind?
 
-Adam Marblestone [00:34:23]: I guess I'm also inspired by the notion of pluralism, that we need to be able to experiment and have different forms of society. And if anyone, even in service of DIAC, you want to avoid this sort of hegemonic, tamping down of change or tamping down of experimentation. It's something I think about sometimes from a neuroscience perspective. Yeah. Human values, right? If human values to part of that is basically encoded by some brainstem and hypothalamus training signals or what have you, that is shaping our development in the context of a very particular set of social interaction affordances and stuff that we have. And I don't think we want to just fix those brainstem patterns. I would like to have more programmable control ultimately over my own mental states and values. But what's the danger in that is you have to maintain some sort of pluralistic system.
+**Adam Marblestone [00:34:23]:** I guess I'm also inspired by the notion of pluralism, that we need to be able to experiment and have different forms of society. And if anyone, even in service of DIAC, you want to avoid this sort of hegemonic, tamping down of change or tamping down of experimentation. It's something I think about sometimes from a neuroscience perspective. Yeah. Human values, right? If human values to part of that is basically encoded by some brainstem and hypothalamus training signals or what have you, that is shaping our development in the context of a very particular set of social interaction affordances and stuff that we have. And I don't think we want to just fix those brainstem patterns. I would like to have more programmable control ultimately over my own mental states and values. But what's the danger in that is you have to maintain some sort of pluralistic system.
 
-Beatrice Erkers [00:35:08]: Yeah. One question that we always ask is like this question of a eucatastrophe, which is the opposite of a catastrophe. An event that once it happens, the world is much better off. I'd be really curious to hear if you have any ideas for a particular event like this that you think if we get this would be much better off.
+**Beatrice Erkers [00:35:08]:** Yeah. One question that we always ask is like this question of a eucatastrophe, which is the opposite of a catastrophe. An event that once it happens, the world is much better off. I'd be really curious to hear if you have any ideas for a particular event like this that you think if we get this would be much better off.
 
-Adam Marblestone [00:35:28]: I do think, although it's incredible…, I have ones at a couple of different levels. So I do really think that right now people think a lot about AI, AGI, and they think a lot about, some people think about this idea of can we digitize or upload the brain. I think that there's a little bit, maybe because it's a bit harder to define what success looks like of just: what if we could have a basic architectural understanding of our own brains. What if neuroscience actually succeeded as a science and we could have a basic architectural understanding of our brains in the same way we have a basic architectural understanding of DNA and RNA and central dogma of biology and how cells work?
+**Adam Marblestone [00:35:28]:** I do think, although it's incredible…, I have ones at a couple of different levels. So I do really think that right now people think a lot about AI, AGI, and they think a lot about, some people think about this idea of can we digitize or upload the brain. I think that there's a little bit, maybe because it's a bit harder to define what success looks like of just: what if we could have a basic architectural understanding of our own brains. What if neuroscience actually succeeded as a science and we could have a basic architectural understanding of our brains in the same way we have a basic architectural understanding of DNA and RNA and central dogma of biology and how cells work?
 
 Like the things I was just saying about, okay, actually, human values are programmed as a certain learning, learning patterns and learning rules that are shaped by these brain stem or hypothalamus circuits. A lot of the human well being is basically in there, what we want and how we interact, what we're motivated to do. So we even just understand what Prof. Stephen Beers calls the steering subsystem of the brain. Even without every detail, not necessarily being able to completely simulate that, but just understanding the basic principles of how that works. What if neuroscience actually succeeded in some sense? We knew how this thing basically programs brains to go and learn. And that would be a big deal in many ways that we couldn't really predict. I think Steve Burns is interested in that from an AI safety angle. That would be an example where a large learning system has been aligned with human values basically is through the steering subsystem of the brain, but also just all the things we could do for human consciousness, all the things we could do for human experience if we actually just, yeah, there's some combination of sort of neuroscience and neuro neurotech just didn't completely fail. It doesn't, you have to completely digitally upload your person, your brain immediately into the cloud or something, or make a super brain. But even if we just knew what these sort of different subsystems of the brain we're doing so that we could modulate them and understand the basic principles of how they work.
 
@@ -289,71 +261,64 @@ So just neuroscience, like having a certain level of progress similar to other s
 
 Again, it's not a law of nature that people struggle to create focused research organizations or programs or whatever, or don't have funding for creative ideas or something that seems very solvable. So what if we could get science into a state where it was just limited more by really hard, actually hard intellectual problems, which would still exist versus by not being able to organize ourselves to prioritize doing science.
 
-Beatrice Erkers [00:37:51]: So let's imagine we've achieved this to be bold, both of your wishes. If you think of a world where that has actually happened, what do you think the main differences between our world today and that world is?
+**Beatrice Erkers [00:37:51]:** So let's imagine we've achieved this to be bold, both of your wishes. If you think of a world where that has actually happened, what do you think the main differences between our world today and that world is?
 
-Adam Marblestone [00:38:04]: It's very hard to predict in both cases because mine are not just concrete things. They're really, if we could really change science, things that would really change our understanding in a different way. So our understanding of what are possible goals. And I think there would just be so many ramifications. It becomes hard to predict. And one of the things I really want to make sure is that we actually got there. I think it would be great if we're like flying around on spaceships and stuff, but. If we don't get to this kind of higher level of understanding, I really like certain sci fi. Sometimes I find sci-fi gets it really right. I can steal Steven Spielberg's AI movie, right? They, the aliens, end up being very enlightened and they understand a lot about psychology and values and stuff in the far future. So I want to make sure we get to a point where we're not just the same us, but just flying around on faster spaceships.
+**Adam Marblestone [00:38:04]:** It's very hard to predict in both cases because mine are not just concrete things. They're really, if we could really change science, things that would really change our understanding in a different way. So our understanding of what are possible goals. And I think there would just be so many ramifications. It becomes hard to predict. And one of the things I really want to make sure is that we actually got there. I think it would be great if we're like flying around on spaceships and stuff, but. If we don't get to this kind of higher level of understanding, I really like certain sci fi. Sometimes I find sci-fi gets it really right. I can steal Steven Spielberg's AI movie, right? They, the aliens, end up being very enlightened and they understand a lot about psychology and values and stuff in the far future. So I want to make sure we get to a point where we're not just the same us, but just flying around on faster spaceships.
 
 Although I think it's also important to greatly reduce scarcity and increase the optionality of what people do and increase economic growth. But I think people sometimes forget that science is going to look totally different and philosophy is going to look totally different in a hundred years.
 
-Beatrice Erkers [00:39:00]: It's a bit like the technical, technological maturity concept. Yeah. It's, it would just,
+**Beatrice Erkers [00:39:00]:** It's a bit like the technical, technological maturity concept. Yeah. It's, it would just,
 
-Adam Marblestone [00:39:06]: maturity that this will all enable.
+**Adam Marblestone [00:39:06]:** maturity that this will all enable.
 
-Beatrice Erkers [00:39:08]: Yeah. Yeah.
+**Beatrice Erkers [00:39:08]:** Yeah. Yeah.
 
-Beatrice Erkers [00:39:09]: And feel free to decline this question, but because you're answering on a very general level, which is clever, but what do you think for yourself that if we had this, what would Adam want to do? What would you, what do you think that you would value in that future?
+**Beatrice Erkers [00:39:09]:** And feel free to decline this question, but because you're answering on a very general level, which is clever, but what do you think for yourself that if we had this, what would Adam want to do? What would you, what do you think that you would value in that future?
 
-Adam Marblestone [00:39:26]: Yeah, just not being distracted by dumb stuff, getting to see that future at all, and not being distracted by really dumb things.
+**Adam Marblestone [00:39:26]:** Yeah, just not being distracted by dumb stuff, getting to see that future at all, and not being distracted by really dumb things.
 
-Beatrice Erkers [00:39:31]: Yeah. Fair enough. That's when you are, it's very easy to get distracted today by a lot of things both from ourselves and everything around us.
+**Beatrice Erkers [00:39:31]:** Yeah. Fair enough. That's when you are, it's very easy to get distracted today by a lot of things both from ourselves and everything around us.
 
-The Importance of Optimism and Public Perception
+**The Importance of Optimism and Public Perception**
 
-Beatrice Erkers [00:39:38]: In terms of this, if we think back, like back to the idea of being positive or being optimistic about the future, is that something that you think is important? I'm asking in particular because I'm thinking about the sort of the question of the public perception of adopting a lot of these technologies and such, and I'm wondering if it's something that in general—my sense is that like the general public is not necessarily super aware of the possibilities. A lot of these technologies and a lot of, even a lot of, like scientists can be a bit more on the gloomy side in my experience, but you have to be very action-oriented.
-
+**Beatrice Erkers [00:39:38]:** In terms of this, if we think back, like back to the idea of being positive or being optimistic about the future, is that something that you think is important? I'm asking in particular because I'm thinking about the sort of the question of the public perception of adopting a lot of these technologies and such, and I'm wondering if it's something that in general—my sense is that like the general public is not necessarily super aware of the possibilities. A lot of these technologies and a lot of, even a lot of, like scientists can be a bit more on the gloomy side in my experience, but you have to be very action-oriented.
 
 [00:40:14] You seem to really think that a lot of these things are like very possible and you're obviously doing a lot about it and making a lot happen. Yeah. What do you think we need to do? Do you think that we need to get the public on board more? Is there anything about this, like the public perception of this that we need to change?
 [00:40:28] Is it important to have a more like optimistic outlook on the future?
 
-Adam Marblestone [00:40:31]: No, I agree. Yeah. At all these different levels. Yeah, no, I think of it as it's just hard to envision what good outcomes would actually look like. There's just not enough work on envisioning good outcomes in detail, right? You can say, "Oh, this could be a problem," or "this could be a problem," or "this could be a problem," but there's not a lot of work on actually envisioning sort of the shape of good outcomes, even the very general shape. And even things that people think of as good outcomes, in some cases, oh, we avoid existential risk, but we're still having a huge international conflict around this or something. Yeah, more work on envisioning good outcomes and just with as much specificity as possible, because I think that people tend to dismiss that type of thinking as, "Oh, that would be nice," unless you provide enormous specificity.
-
+**Adam Marblestone [00:40:31]:** No, I agree. Yeah. At all these different levels. Yeah, no, I think of it as it's just hard to envision what good outcomes would actually look like. There's just not enough work on envisioning good outcomes in detail, right? You can say, "Oh, this could be a problem," or "this could be a problem," or "this could be a problem," but there's not a lot of work on actually envisioning sort of the shape of good outcomes, even the very general shape. And even things that people think of as good outcomes, in some cases, oh, we avoid existential risk, but we're still having a huge international conflict around this or something. Yeah, more work on envisioning good outcomes and just with as much specificity as possible, because I think that people tend to dismiss that type of thinking as, "Oh, that would be nice," unless you provide enormous specificity.
 
 [00:41:12] It is a double standard. They can just say, "Oh, this could go wrong," and even if I don't give a lot of specificity to people, "Oh, yeah, that could go wrong." But unless I say, "Oh, in incredible detail how this could go," people will still say, "Oh, that's just wishful thinking" or something, or "it won't work out." So just envisioning a positive scenario in extremely great detail, and I actually include that at all these different levels, including if you're a researcher and you could have any tool in your field that you needed, right?
 
-
 [00:41:33] What specifically would that tool be? That's a FRO question. So we're doing that within research of just what would it be and then it turns out, okay, actually, yes, that cost millions of dollars, but it's not like it's like a time machine that is totally impossible, right? It's actually something that, that you could do.
 
-
 [00:41:47] So I've been inspired also by Tom Khalil, who's our board chair, and his sort of magic laptop thought experiment touristy, if you could ask a 15 minutes with the president, but you could only ask them to do very specific things. Call this person and have them call this other person and say this very specific thing, you couldn't just ask them to create magic for you, but you had to say you call the CEO of this and called the president of that.
-
 
 [00:42:05] And what exactly do you ask them to do? And if they would do all those things, then, do you know exactly what you would ask them to do? That's equivalent of that for a much smaller scale for science. And we somehow need this in the big picture too in society. And it's, I think it's, I think you're doing some great work on that.
 
 [00:42:21] I need a lot more work on that. Yeah.
 
-Beatrice Erkers [00:42:22]: Yeah. Yeah. I love the - I very much agree on the sort of double standards of this and like negative versus positive futures that if you say something can go wrong, it's very much agreed on. And in terms of world building or yeah, I guess we're doing a lot of world building stuff right now to try to do that.
+**Beatrice Erkers [00:42:22]:** Yeah. Yeah. I love the - I very much agree on the sort of double standards of this and like negative versus positive futures that if you say something can go wrong, it's very much agreed on. And in terms of world building or yeah, I guess we're doing a lot of world building stuff right now to try to do that.
 
 [00:42:38] But the FRO idea, I guess, is nice because it breaks it down even more. And we're trying to do that with world building that we're trying to be like, we're trying to create this year in the future with this level of AI. And, but yeah, even being even more specific is probably good. But other than that, I agree very much with that. Keeping it open-ended is probably the most smart thing we can do because we don't necessarily know what's best for the future and such. But to inspire action today, it's probably better to have these like concrete things.
 
-Adam Marblestone [00:43:09]: Yeah, you can be approximately correct, but concrete enough things could be really, can be really helpful.
+**Adam Marblestone [00:43:09]:** Yeah, you can be approximately correct, but concrete enough things could be really, can be really helpful.
 [00:43:15] I find them to be really helpful.
 
-Beatrice Erkers [00:43:16]: Yeah. We're down to the last two minutes, so I'll ask you, I think, one or two quick questions before we round off, but first I would just love to hear, do you have any favorite resources that you would recommend? It could be a paper or a movie or fiction or nonfiction, anything that you think has had a profound impact on you that you would recommend others to read.
+**Beatrice Erkers [00:43:16]:** Yeah. We're down to the last two minutes, so I'll ask you, I think, one or two quick questions before we round off, but first I would just love to hear, do you have any favorite resources that you would recommend? It could be a paper or a movie or fiction or nonfiction, anything that you think has had a profound impact on you that you would recommend others to read.
 
-Adam Marblestone [00:43:35] I have a list of some of these on my website on the talks writings. Page of my website. I just have this seemingly random list of all these different papers that I've really liked and stuff. And I'm not sure how helpful that is, but I love something that will cause you to go down a rabbit hole that you might not otherwise go down.
+**Adam Marblestone [00:43:35]** I have a list of some of these on my website on the talks writings. Page of my website. I just have this seemingly random list of all these different papers that I've really liked and stuff. And I'm not sure how helpful that is, but I love something that will cause you to go down a rabbit hole that you might not otherwise go down.
 
-Beatrice Erkers [00:43:52]: That's perfect. We'll share the list and people can look at what's relevant to them. The last question I'll ask you is just if you could think of the best advice that you ever received?
+**Beatrice Erkers [00:43:52]:** That's perfect. We'll share the list and people can look at what's relevant to them. The last question I'll ask you is just if you could think of the best advice that you ever received?
 
-‍
+**Adam Marblestone** [00:44:01]**:** I got some good advice about learning and trying to become a scientist from my undergrad research advisor who said, don't neglect the time and dimension in your own development. People are always asking you to produce things and it's okay. Have I created my billion dollar startup yet? By the time I'm 19 or whatever, it's actually, you're here to learn. So I would recommend people try to spend some time learning fundamentals and don't, if you need to spend five years learning physics or something, and you're worried that you're not going to be producing a lot of outside value for the world during those five years, probably just don't worry about it. It's not a very long time at the end. Do you understand physics or something?
 
-Adam Marblestone [00:44:01]: I got some good advice about learning and trying to become a scientist from my undergrad research advisor who said, don't neglect the time and dimension in your own development. People are always asking you to produce things and it's okay. Have I created my billion dollar startup yet? By the time I'm 19 or whatever, it's actually, you're here to learn. So I would recommend people try to spend some time learning fundamentals and don't, if you need to spend five years learning physics or something, and you're worried that you're not going to be producing a lot of outside value for the world during those five years, probably just don't worry about it. It's not a very long time at the end. Do you understand physics or something?
+**Beatrice Erkers** [00:44:31]**:** Yeah, that's probably very good advice. And yeah, you'll probably have the most impact in your forties or fifties or yeah, later on.
 
-Beatrice Erkers [00:44:31]: Yeah, that's probably very good advice. And yeah, you'll probably have the most impact in your forties or fifties or yeah, later on.
+**Adam Marblestone** [00:44:38]**:** think on a long enough timescale that you're not neglecting your own development.
 
-Adam Marblestone [00:44:38]: think on a long enough timescale that you're not neglecting your own development.
+**Beatrice Erkers** [00:44:42]**:** That's great advice. Thank you so much, Adam, for joining.
 
-Beatrice Erkers [00:44:42]: That's great advice. Thank you so much, Adam, for joining.
+**Adam Marblestone** [00:44:47]**:** it's great to be here. Thank you so much. Yeah.
 
-Adam Marblestone [00:44:47]: it's great to be here. Thank you so much. Yeah.
-
-Beatrice Erkers [00:44:49]: Lovely to hear. Thank you so much for listening to this episode of the Existential Hope podcast. Don't forget to subscribe to our podcast for more episodes like this one. You can also stay connected with us by subscribing to our substack and visit existentialhope. com. If you want to learn more about our upcoming project events and explore additional resources on the existential opportunities and the risks of the world's most impactful technologies, I would recommend going to our Existential Hope library. Thank you again for listening and we'll see you next time on the Existential Hope podcast.
+**Beatrice Erkers** [00:44:49]**:** Lovely to hear. Thank you so much for listening to this episode of the Existential Hope podcast. Don't forget to subscribe to our podcast for more episodes like this one. You can also stay connected with us by subscribing to our substack and visit existentialhope. com. If you want to learn more about our upcoming project events and explore additional resources on the existential opportunities and the risks of the world's most impactful technologies, I would recommend going to our Existential Hope library. Thank you again for listening and we'll see you next time on the Existential Hope podcast.

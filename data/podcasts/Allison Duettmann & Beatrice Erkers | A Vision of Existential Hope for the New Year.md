@@ -1,3 +1,9 @@
+---
+title: "Allison Duettmann & Beatrice Erkers | A Vision of Existential Hope for the New Year"
+date: "2026-03-17"
+url: "https://www.existentialhope.com/podcasts/allison-duettmann-beatrice-erkers-a-vision-of-existential-hope-for-the-new-year"
+---
+
 [00:00:00] Beatrice Erkers: Welcome to another episode of the Existential Hope podcast, where we explore visionary ideas and how science and technology can help shape a brighter future. Normally we bring you conversations with leading technologists and scientists, but today we're doing something a little different. It's the end of the year, and so we thought we'd do a little bit of a holiday special.
 
 [00:00:16] So today it'll be me, Beatrice, who runs this podcast along with Allison Duettmann who is the co-host and we'll be interviewing each other about these topics basically. Yeah, because we've spent a lot of time thinking about the core questions that we often ask our guests: what a hopeful future looks like, how we can achieve it, and what role we each play in creating it.
@@ -375,5 +381,3 @@
 [00:50:33] Beatrice Erkers: I think that's, yeah, very great advice as well. And yeah, very true. We're all just adulting, yeah, we should really conclude this because we're way over time, but as always, really nice talking to you, Allison. And yeah, happy holidays to everyone. This is our special end of the year episode. So I, yeah, wish everyone a very happy new year and yeah, to building better futures.
 
 [00:50:53] See you in the next one.
-
-‍

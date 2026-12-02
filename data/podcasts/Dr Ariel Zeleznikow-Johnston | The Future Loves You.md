@@ -1,3 +1,9 @@
+---
+title: "Dr Ariel Zeleznikow-Johnston | The Future Loves You"
+date: "2026-03-17"
+url: "https://www.existentialhope.com/podcasts/ariel-zeleznikow-johnston"
+---
+
 [00:00:00] Beatrice: Welcome to another episode of the Existential Hope podcast, where we dive into the ideas and visions of the world's most forward thinking minds. I'm your host, Beatrice Erkers, and today we have a truly fascinating guest with us, Dr Ariel Zeleznikow-Johnston. Ariel is a Foresight Institute fellow and a neuroscientist currently working as a research fellow at Monash University.
 
 [00:00:18] His work focuses on exploring the potential of brain preservation to extend life. And he also recently wrote a book called The Future Loves You: How And Why We Should Abolish Death, which is set to be released on November 28 in 2024. And I highly recommend you pre-order the book. I'm gonna put a link up to the Amazon page where you can pre-order the book.
@@ -284,17 +290,17 @@
 
 [00:40:05] Beatrice: Yeah. No, there's definitely challenges, but I think there's also hope still. So one of the questions that we always ask is this one of a eucatastrophe. So a eucatastrophe being the opposite of a catastrophe.
 
-[00:40:17] So it's an event that after it happens, there's more value in the world. And yeah, I'd just love to hear if you had to think of a eucatastrophe, what would be your best eucatastrophe that you can imagine right now?
+[00:40:17] So it's an event that after it happens, there's more value in the world. **And yeah, I'd just love to hear if you had to think of a eucatastrophe, what would be your best eucatastrophe that you can imagine right now?**
 
-[00:40:28] Ariel: I'm going to cheat a little bit and basically steal from my book, where like the thing that I most think about and most would like to happen is to see the integration of brain preservation technologies into the medical system, where each individual who is approaching the end of their life
+**[00:40:28] Ariel: I'm going to cheat a little bit and basically steal from my book, where like the thing that I most think about and most would like to happen is to see the integration of brain preservation technologies into the medical system, where each individual who is approaching the end of their life**
 
-[00:40:44] can make a choice that I would like to be preserved when I reach a certain threshold of illness, when I am imminently dying, such that there is some realistic chance that at some point in the future, my preserved body or me can be revived. And that would look like integration of these brain preservation facilities into hospitals, into hospices.
+**[00:40:44] can make a choice that I would like to be preserved when I reach a certain threshold of illness, when I am imminently dying, such that there is some realistic chance that at some point in the future, my preserved body or me can be revived. And that would look like integration of these brain preservation facilities into hospitals, into hospices.**
 
-[00:41:05] It would look like having warehouses where preserved individuals' bodies can be stored. It would look like having a shared political will to develop these technologies, to integrate these technologies into our healthcare and medical systems such that any and every individual who elected to take these up would be able to have access to them and would be able to have a good guarantee of ensuring that their brain was well preserved.
+**[00:41:05] It would look like having warehouses where preserved individuals' bodies can be stored. It would look like having a shared political will to develop these technologies, to integrate these technologies into our healthcare and medical systems such that any and every individual who elected to take these up would be able to have access to them and would be able to have a good guarantee of ensuring that their brain was well preserved.**
 
-[00:41:28] And I, as I say in the book, I don't even think it would be that expensive to do. These aren't particularly complicated or particularly expensive procedures. My guess is if done at a country-wide scale, it costs something like 10,000 per procedure, and a few hundred to a few thousand dollars in storage costs per individual per year.
+**[00:41:28] And I, as I say in the book, I don't even think it would be that expensive to do. These aren't particularly complicated or particularly expensive procedures. My guess is if done at a country-wide scale, it costs something like 10,000 per procedure, and a few hundred to a few thousand dollars in storage costs per individual per year.**
 
-[00:41:45] I really feel like it is something that would be achievable, and through doing so, would help us abolish death. This horrible thing that's been around since forever, but which I don't think is inevitable and has to continue into the future if we take active steps like this. That would be my eucatastrophe.
+**[00:41:45] I really feel like it is something that would be achievable, and through doing so, would help us abolish death. This horrible thing that's been around since forever, but which I don't think is inevitable and has to continue into the future if we take active steps like this. That would be my eucatastrophe.**
 
 [00:42:00] Beatrice: Yeah, I love it. It's very concrete, which I love. Oftentimes, when you ask this question, it can be like, yeah, very just a positive future in general, but this is very concrete, which I appreciate. I think we can really make a cool art piece, trying to visualize this. Yeah, let's try to wrap it up.
 
@@ -329,4 +335,3 @@
 Ariel: No, thank you. Been a pleasure.
 
 [00:45:11] Beatrice: Thank you so much for listening to this episode of the Existential Hope podcast. Don't forget to subscribe to our podcast for more episodes like this one. You can also stay connected with us by subscribing to our substack and visit existentialhope.com. If you want to learn more about our upcoming projects, events and explore additional resources on the existential opportunities and the risks of the world's most impactful technologies, I would recommend going to our Existential Hope library. [00:45:34] Thank you again for listening and we'll see you next time on the Existential Hope podcast.
-

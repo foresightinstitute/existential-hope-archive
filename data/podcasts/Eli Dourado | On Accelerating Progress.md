@@ -1,67 +1,42 @@
-Eli Dourado of the Abundance Institute on Accelerating Progress
-‍
+---
+title: "Eli Dourado | On Accelerating Progress"
+date: "2026-03-17"
+url: "https://www.existentialhope.com/podcasts/eli-dourado-on-accelerating-progress"
+---
+
+### **Eli Dourado of the Abundance Institute on Accelerating Progress**
 
 [00:00:00] Beatrice: Welcome to another episode of the Existential Hope podcast, where we explore the minds and visions of some of the world's most forward-thinking individuals. I'm your host, Beatrice Erkers, and today we have a very special guest, Eli Dourado. This episode is an Edge Esmeralda special, featuring my co-host, Allison Duettmann, who will be interviewing Eli.
 
-‍
-
 Eli and Allison met at Edge Esmeralda, a pop-up village for people working on building a better future. The event took place in Healdsburg, California in June 2024. It offered participants an opportunity to learn from experts across various fields, incubate novel technologies, and explore new ways of living.
-
-‍
 
 This gathering also serves as a prototype for a permanent new town called Esmeralda. I recommend keeping an eye out for upcoming EDGE events, including EDGE City Lanna in Thailand this October. For more information, visit edgecity.live. We'll also link to that website from this episode.
 
-‍
-
 [00:01:03] Beatrice: Now, back to Eli. Eli is the chief economist at the Abundance Institute, where he is on what he calls a sacred quest to accelerate American economic growth, which has stagnated since the early 1970s. Eli focuses on addressing the uneven productivity growth across different industries, which you'll hear more about in this episode.
-
-‍
 
 Before joining the Abundance Institute, he was a senior research fellow at the Center for Growth and Opportunity. He led global policy and communications at BOOM and directed the technology policy program at the Mercatus Center at George Mason University, where he also holds a PhD in economics.
 
-‍
-
 For a full transcript of today's episode, a list of recommended resources, and other exclusive content, visit existentialhope.com. Don't forget to sign up for our newsletter to stay updated with the latest episodes and community updates. Now let's welcome Allison Duettmann interviewing Eli Dourado on the Existential Hope podcast.
 
-‍
-
-Meet Eli Dourado: Chief Economist at the Abundance Institute
-
-‍
+**Meet Eli Dourado: Chief Economist at the Abundance Institute**
 
 [00:01:57] Allison: Welcome to the Existential Hope podcast. I'm delighted today to be joined by Eli Dourado. Eli is the Chief Economist at the Abundance Institute. He focuses mostly on the hard tech and innovation needed to drive large increases in economic growth. You've worked on many different topics, always applying a progress-oriented, optimistic lens to issues dear to Foresight's heart.
 
-‍
-
 You write about these topics, do some investing, and try to encourage policy change. You educate people on many important areas and you're an all-around optimistic, pragmatic, progress-driven individual.
-
-‍
 
 I met you a few years ago at our Vision Weekend, through an introduction by Jason Crawford, who highly recommended you. Since then, I've been trying to keep up with your various Substacks, Works in Progress articles, and other publications. It's been a wild ride following you because you have a wide breadth of topics that you apply your progress lens to.
 
-‍
-
 I'm excited that you're here. Thank you for joining. Maybe you could start by introducing yourself, mentioning anything I missed, and giving our listeners some perspective on what got you started on your current path. It's quite unusual, and I'm excited to hear more.
-
-‍
 
 [00:03:23] Eli: Thank you, Allison. You're too kind. Let's see, what got me started on my path? I was trained as an economist, very interested in political economy and that broad topic. As I was doing my PhD and on track to enter academia, I realized that wasn't the life for me.
 
-‍
-
 I veered off into the tech policy world, spending a few years at the Mercatus Center where I developed a real appreciation for hard technology. I left to work on hard technology, spending a few years as the first policy hire at Boom, a company building supersonic airliners. This involved pragmatic interactions with policymakers in that space.
-
-‍
 
 When I left Boom, I returned to nonprofits, spending time at the Center for Growth and Opportunity and now at the Abundance Institute. I apply an economic lens to what actually drives economic growth. If we were trying to significantly increase economic growth, how would we do it? We would try to increase productivity, deploy technologies that increase productivity widely, and saturate the economy with maximum productivity-generating technologies.
 
-‍
-
 That's the lens I look through, thinking about how we could actually increase economic growth if we were truly trying. This principle guides my work.
 
-‍
-
-The Abundance Institute's Mission 
+**The Abundance Institute's Mission**
 
 [00:05:01] Allison: Could you share more about the Abundance Institute, especially the levers through which you're trying to implement change? You do a lot of writing. What other levers do you have in your toolbox?
 
@@ -71,7 +46,7 @@ A key challenge is addressing people's fear of change, which is a common human r
 
 [00:06:04] Allison: Great. I'm excited to dig deeper into some of the technologies you mentioned in a moment. You've been at various institutions and organizations over your rich career path at this point.
 
-Cultural Shifts in Progress Studies
+**Cultural Shifts in Progress Studies**
 
 [00:06:16] Allison: In this field of broadly progress studies, or however you define it, how have you seen the cultural shift in how people think about the future from when you started getting interested to now? I definitely see that there's finally a wave of people coming out of the closet and being excited about progress again. How did you perceive that cultural moment or shift over the years you've been involved?
 
@@ -95,7 +70,7 @@ I really like this concept, and I think it's the most important thing. It's also
 
 [00:10:49] Eli: It's a good question.
 
-Challenges and Solutions for Economic Growth
+**Challenges and Solutions for Economic Growth**
 
 [00:10:50] Eli: I think the period of fastest TFP growth in the U.S. was from about 1928 to 1973. During this time, you had a lot of economic change. The Great Depression, interestingly, was a time of consolidation and figuring out how to make things work under severe economic hardship. World War II was perhaps the only time in American history when people were really not complacent at all. We pulled out all the stops to make things happen, leading to incredible innovation and rapid change.
 
@@ -106,8 +81,6 @@ Since 1973, TFP has grown much more slowly. We've done better on environment and
 Today's economic hindrances are that it's hard to inconvenience people, do things that might be unsafe, or destroy jobs. During World War II, we didn't care about these things as much, which allowed for more rapid progress.
 
 [00:13:25] Allison: So it's institutional mission creep. It's much easier to add more safety regulations and policies than to remove them. Reforming institutions like the NIH or FDA is challenging because they accumulate red tape over time.
-
-‍
 
 [00:13:46] Eli: Interestingly, we've seen some agencies admit they've gone too far on safety. The FAA, for example, realized their stringent safety requirements for small personal airplanes were pushing people towards less safe experimental aircraft. They're now considering weakening safety standards to actually make things safer overall and promote innovation. Getting more agencies to see things this way could drive a lot of progress.
 
@@ -127,9 +100,7 @@ With government agencies, we don't have that choice. We can't have a new startup
 
 [00:19:36] Allison: I guess you have somewhat of a little bit of competition, at least to the extent that there's regulatory arbitrage.
 
-‍
-
-Regulatory Arbitrage and Digital Innovation
+**Regulatory Arbitrage and Digital Innovation**
 
 [00:19:46] Eli: Yeah, I'm a big fan of regulatory arbitrage. However, there are many areas where it doesn't work at all. For example, in the supersonic industry, you can't just fly supersonic within a charter city like Prospera or Singapore. You need approval from the biggest travel markets globally.
 
@@ -147,7 +118,7 @@ There's some regulatory arbitrage through medical tourism and a few other innova
 
 [00:22:13] Allison: Okay. Maybe we can discuss one more societal or governance topic. You've also written about different voting systems and how we could use those to create change within the U.S. without having to look elsewhere.
 
-Reforming Voting Systems for Improved Governance
+**Reforming Voting Systems for Improved Governance**
 
 [00:22:26] Allison: Could you bring people up to speed on what you wrote about voting systems?
 
@@ -167,7 +138,7 @@ There are better and worse forms of it. Many places use instant runoff voting, w
 
 [00:26:04] Allison: Okay, so now we've covered a lot of the societal and regulatory issues. Let's talk about the future.
 
-The Forward-Looking Perspective
+**The Forward-Looking Perspective**
 
 [00:26:12] Allison: One refreshing thing about you is that while you're pragmatic, you're also deeply optimistic about the future. I'm curious, were you always this way? Did you read something that influenced you, or is it more an inherent attitude towards life?
 
@@ -179,13 +150,13 @@ By disposition, I've always been interested in what the future might look like. 
 
 [00:28:03] Allison: That's wonderful. I think many economists I know have a similar disposition - very forward-looking with an appetite or ability to hold large time spans and changes over time in their heads.
 
-Imagining Positive Futures
+**Imagining Positive Futures**
 
 [00:28:17] Allison: And if they have an interest in the future, they're at least willing to consider quite ambitious worlds. That's nice. Okay, could you share more specifically - if you could wave a magic wand, even though economists hate that saying because there is no magic wand and it's all humans cooperating with each other - what would a positive future look like to you? If we get the world that you think of when you say "the future looked like the future again," what would it look like?
 
-[00:28:42] Eli: I tend to divide things into four key sectors of the economy: health, housing, energy, and transportation. 
+[00:28:42] Eli: I tend to divide things into four key sectors of the economy: health, housing, energy, and transportation.
 
-Revolutionizing Healthcare
+**Revolutionizing Healthcare**
 
 Health is currently about 17-18% of GDP, a huge expenditure. I think about how we can drive costs down while getting better health outcomes.
 
@@ -205,7 +176,7 @@ It'll be interesting to see how quickly AI chatbots or their successors can subs
 
 [00:32:33] Eli: That was only one of four topics.
 
-Innovations in Housing
+**Innovations in Housing**
 
 [00:32:35] Eli: That was health. Now, let's talk about housing. I think it's relatively conventional - we should build more. Not everywhere has to be high-rises or even multifamily housing. I would look at specific parts of various cities where we've found a zoning tax, and we should liberalize zoning in those areas.
 
@@ -213,7 +184,7 @@ One thing people often don't recognize is that we can have both more affordabili
 
 We need to cater to the broad range of preferences people have in housing. Not everybody has to live in a dense, urban, walkable neighborhood if they don't want to, but we should have at least some of that for the people who do want it. I think that's uncontroversial territory.
 
-Energy and Environmental Challenges
+**Energy and Environmental Challenges**
 
 [00:33:41] Eli: Now for energy and transportation. In energy, we just need a lot more deployment. We have many tools, but we make it hard to build new capacity. Building a big solar farm requires going through lots of environmental reviews, getting permission from the grid to connect, and dealing with opposition from local groups or big environmental organizations. For example, about one-seventh of all NEPA lawsuits are from the Sierra Club.
 
@@ -235,7 +206,7 @@ Falling solar and battery prices are good for nuclear and geothermal too, as the
 
 [00:37:44] Eli: Yes, very cool stuff.
 
-The Future of Transportation
+**The Future of Transportation**
 
 [00:37:46] Eli: And then the other thing in transportation that I'm super excited for is the return of supersonic flight.
 
@@ -263,7 +234,7 @@ We know a lot more today about softening the boom. If we relaxed the overland ba
 
 [00:41:50] Allison: Okay, wonderful.
 
-Overcoming Technological Barriers
+**Overcoming Technological Barriers**
 
 [00:41:51] Allison: We've talked about what you think is holding general societal progress back. Is there anything specific holding these technologies back? Or if we're on a good path in five years, what are indicators of that versus stagnation? Are there any universal factors holding all of these areas back that we haven't discussed yet, or what's blocking that world right now?
 
@@ -275,7 +246,7 @@ I'm optimistic in the sense that we can realize the future, but pessimistic in t
 
 Within these newer domains, do you think it's easier to get people excited about them, even though they're not truly new, rather than shifting thinking about familiar domains? Is that why you focus on these newer areas? Is there anything we can learn from these new domains to push for progress?
 
-The Role of Imagination
+**The Role of Imagination**
 
 [00:44:01] Eli: I think what's scarce is people's imagination. If you can explain to people what's possible with new technology like longevity tech - that we could cure or prevent many age-related diseases, extend healthspan and lifespan - most people aren't naturally thinking about that. You have to raise it to their consciousness. Being on the cutting edge and explaining the implications if we get it right has to be part of the vision that drives people forward.
 
@@ -285,7 +256,7 @@ The Role of Imagination
 
 [00:46:06] Allison: We're actually having another workshop this year with Eric Drexler, who's worked on this molecular systems engineering platform, and another effort with Jeremy Barton to create a roadmap for functional nanomachine systems, possibly with an institute around that. That's definitely the question we'll be asking at this workshop - what's the MVP that could get the idea across and also set up a flywheel for more applications? Even if it's still somewhat distant and expensive, requiring lots of interdisciplinary progress, what's that one thing? I'll let you know if and when we have the answer to this question because it seems really difficult.
 
-Communicating Complex Ideas
+**Communicating Complex Ideas**
 
 [00:46:54] Allison: We've covered a lot of ground, thanks to your exceptional skill in conveying difficult concepts in an easily digestible way that gets people excited. How did you develop this writing talent? For someone new entering the "progress universe," what should they read, listen to, or do to get up to speed and think the way you do?
 
@@ -307,35 +278,18 @@ I'd also encourage more people to write more often and share their ideas earlier
 
 [00:49:58] Allison: Okay.
 
-Final Thoughts
+**Final Thoughts**
 
 [00:49:58] Allison: Thank you so much. Is there anything else you wish I would have asked, or any action item you want people to take away from this? Any final bits? Or how can people find you? That would be very useful to know.
 
-‍
-
 [00:50:08] Eli: Yeah, I'm on Twitter at @EliDourado and elidourado.com on the web. I have a blog/newsletter there, and I'm at the Abundance Institute at abundance.institute. It's been great talking to you, Allison. I really appreciate you and your energy and everything you put into this movement.
-
-‍
 
 [00:50:28] Allison: It was very fun, and I'm sure we could have covered much more. I really appreciate you coming on. Thanks a lot for all the work that you do. I'm excited to hopefully see you in person soon, maybe in October for the Progress Forum?
 
-‍
-
 [00:50:44] Eli: Sounds good. Yes, I'll be there.
-
-‍
 
 [00:50:44] Allison: All right. Thanks a lot, Eli. Have a good day.
 
-‍
-
 [00:50:53] Beatrice: Thank you so much for listening to this episode of the Existential Hope podcast. Don't forget to subscribe to our podcast for more episodes like this one. You can also stay connected with us by subscribing to our Substack and visit existentialhope.com if you want to learn more about our upcoming projects, events, and explore additional resources on the existential opportunities and risks of the world's most impactful technologies. I would recommend going to our Existential Hope library.
 
-‍
-
 [00:51:18] Thank you again for listening, and we'll see you next time on the Existential Hope podcast.
-
-‍
-
-Read
-less
