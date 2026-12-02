@@ -1,6 +1,6 @@
 # Existential Hope Archive
 
-How could emerging technology go well? <!--count:words-->490,000<!--/count--> words of expert thinking on positive futures: podcast transcripts, essays, worldbuilding scenarios, and research reports from the Foresight Institute's Existential Hope program. Structured for reuse, and updated automatically every week.
+How could emerging technology go well? <!--count:words-->520,000<!--/count--> words of expert thinking on positive futures: podcast transcripts, essays, worldbuilding scenarios, and research reports from the Foresight Institute's Existential Hope program. Structured for reuse, and updated automatically every week.
 
 ## What is Existential Hope?
 
@@ -12,11 +12,11 @@ Most serious thinking about technology's future focuses on what could go wrong. 
 |----------|-------|-------------|
 | [Podcasts](https://www.existentialhope.com/podcasts) | <!--count:podcasts-->65<!--/count--> | Full transcripts of the Existential Hope podcast. Conversations with researchers, builders, and thinkers on AI, biotech, governance, longevity, space, and more. |
 | [Existential Hope in Practice](https://theexistentialhope.substack.com) | <!--count:essays-->0<!--/count--> | Essays from the Existential Hope Substack on putting existential hope into practice |
-| [World Gallery](https://worlds.existentialhope.com) | <!--count:worlds-->41<!--/count--> | Speculative scenarios for 2035: structured worldbuilding exercises covering technology, institutions, crises overcome, and transformed sectors |
+| [World Gallery](https://worlds.existentialhope.com) | <!--count:worlds-->135<!--/count--> | Speculative scenarios for 2035: structured worldbuilding exercises covering technology, institutions, crises overcome, and transformed sectors |
 | [AI Pathways](https://www.existentialhope.com/ai-pathways) | <!--count:ai-pathways-->2<!--/count--> | Scenario planning reports: d/acc (decentralized, democratic, defensive, differential acceleration) and Tool AI pathways |
 | X-Hope | <!--count:x-hope-->1<!--/count--> | Report from the Transformative AI Institution Design Hackathon (Feb 2024, SF) |
 
-Total: ~<!--count:words-->490,000<!--/count--> words of curated content on technology futures.
+Total: ~<!--count:words-->520,000<!--/count--> words of curated content on technology futures.
 
 ## Data format
 
@@ -58,7 +58,7 @@ To run it immediately, open the Actions tab, pick "Weekly archive sync" and clic
 
 ## Why we're publishing this
 
-Most thinking about positive technology futures — how emerging tech could actually go well — lives in formats that are hard to build on: podcast audio, one-off blog posts, workshop notes. There's plenty of machine-readable data on risks and failures. There's much less on what good outcomes look like and how to get there. This archive brings <!--count:words-->490,000<!--/count--> words of that thinking into a single, structured, machine-readable dataset.
+Most thinking about positive technology futures — how emerging tech could actually go well — lives in formats that are hard to build on: podcast audio, one-off blog posts, workshop notes. There's plenty of machine-readable data on risks and failures. There's much less on what good outcomes look like and how to get there. This archive brings <!--count:words-->520,000<!--/count--> words of that thinking into a single, structured, machine-readable dataset.
 
 Two reasons this matters:
 
@@ -66,7 +66,7 @@ Two reasons this matters:
 
 **A base layer for new work.** The archive is structured for reuse. Some possibilities:
 
-- Identify convergent futures: what do <!--count:worlds-->41<!--/count--> independent worldbuilding scenarios keep arriving at?
+- Identify convergent futures: what do <!--count:worlds-->135<!--/count--> independent worldbuilding scenarios keep arriving at?
 - Extract hyper-entities — technologies and institutions that don't fully exist yet but are already attracting funding, talent, and attention, like chemputing or immune-computer interfaces (a concept from Michael Nielsen). We did this as a [worked example](examples/hyper-entities/).
 - Map where <!--count:podcasts-->65<!--/count--> podcast guests agree and disagree on which technologies will matter most
 - Build foresight or scenario-planning tools grounded in real expert thinking
