@@ -1,6 +1,6 @@
 # Existential Hope Archive
 
-How could emerging technology go well? 490,000 words of expert thinking on positive futures: podcast transcripts, worldbuilding scenarios, and research reports from the Foresight Institute's Existential Hope program. Structured for reuse.
+How could emerging technology go well? <!--count:words-->490,000<!--/count--> words of expert thinking on positive futures: podcast transcripts, essays, worldbuilding scenarios, and research reports from the Foresight Institute's Existential Hope program. Structured for reuse, and updated automatically every week.
 
 ## What is Existential Hope?
 
@@ -10,12 +10,13 @@ Most serious thinking about technology's future focuses on what could go wrong. 
 
 | Category | Count | Description |
 |----------|-------|-------------|
-| [Podcasts](https://www.existentialhope.com/podcasts) | 65 | Full transcripts of the Existential Hope podcast. Conversations with researchers, builders, and thinkers on AI, biotech, governance, longevity, space, and more. |
-| [World Gallery](https://worlds.existentialhope.com) | 41 | Speculative scenarios for 2035: structured worldbuilding exercises covering technology, institutions, crises overcome, and transformed sectors |
-| [AI Pathways](https://www.existentialhope.com/ai-pathways) | 2 | Scenario planning reports: d/acc (decentralized, democratic, defensive, differential acceleration) and Tool AI pathways |
-| X-Hope | 1 | Report from the Transformative AI Institution Design Hackathon (Feb 2024, SF) |
+| [Podcasts](https://www.existentialhope.com/podcasts) | <!--count:podcasts-->65<!--/count--> | Full transcripts of the Existential Hope podcast. Conversations with researchers, builders, and thinkers on AI, biotech, governance, longevity, space, and more. |
+| [Existential Hope in Practice](https://theexistentialhope.substack.com) | <!--count:essays-->0<!--/count--> | Essays from the Existential Hope Substack on putting existential hope into practice |
+| [World Gallery](https://worlds.existentialhope.com) | <!--count:worlds-->41<!--/count--> | Speculative scenarios for 2035: structured worldbuilding exercises covering technology, institutions, crises overcome, and transformed sectors |
+| [AI Pathways](https://www.existentialhope.com/ai-pathways) | <!--count:ai-pathways-->2<!--/count--> | Scenario planning reports: d/acc (decentralized, democratic, defensive, differential acceleration) and Tool AI pathways |
+| X-Hope | <!--count:x-hope-->1<!--/count--> | Report from the Transformative AI Institution Design Hackathon (Feb 2024, SF) |
 
-Total: ~490,000 words of curated content on technology futures.
+Total: ~<!--count:words-->490,000<!--/count--> words of curated content on technology futures.
 
 ## Data format
 
@@ -23,17 +24,41 @@ All content is in Markdown (.md) files organized by category:
 
 ```
 data/
-├── podcasts/           # "Speaker Name | Topic.md" format, timestamped transcripts
+├── podcasts/           # "Speaker Name | Topic.md": metadata header + transcript
+├── essays/             # Existential Hope in Practice essays from Substack
 ├── world-gallery/      # "World Name.md" format, structured scenario templates
 ├── reports/
 │   ├── ai-pathways/    # Long-form research reports
 │   └── x-hope/        # Hackathon documentation
 └── source_urls.json    # Index mapping each file to its source URL and type
+llms.txt                # Catalog of every file with dates and descriptions, for AI agents
 ```
+
+Most files start with a short metadata header, for example:
+
+```
+---
+title: "Guest Name | Episode Title"
+date: "2026-11-12"
+url: "https://www.existentialhope.com/podcasts/..."
+description: "One-paragraph episode description"
+---
+```
+
+## How it stays up to date
+
+A GitHub Action ([`.github/workflows/sync.yml`](.github/workflows/sync.yml)) runs every Monday and commits any changes:
+
+- **Podcasts:** re-pulls every published episode's transcript and description from the existentialhope.com Webflow CMS (read-only API token stored as the `WEBFLOW_API_TOKEN` repo secret). Episodes without a transcript yet are picked up on a later run.
+- **Essays:** adds new posts from the Existential Hope Substack that are tagged "Existential Hope in Practice".
+- **World Gallery:** adds new worlds from worlds.existentialhope.com via the WordPress API.
+- Counts in this README and `llms.txt` are regenerated on each run.
+
+To run it immediately, open the Actions tab, pick "Weekly archive sync" and click "Run workflow". The scripts live in [`scripts/sync/`](scripts/sync/).
 
 ## Why we're publishing this
 
-Most thinking about positive technology futures — how emerging tech could actually go well — lives in formats that are hard to build on: podcast audio, one-off blog posts, workshop notes. There's plenty of machine-readable data on risks and failures. There's much less on what good outcomes look like and how to get there. This archive brings 490,000 words of that thinking into a single, structured, machine-readable dataset.
+Most thinking about positive technology futures — how emerging tech could actually go well — lives in formats that are hard to build on: podcast audio, one-off blog posts, workshop notes. There's plenty of machine-readable data on risks and failures. There's much less on what good outcomes look like and how to get there. This archive brings <!--count:words-->490,000<!--/count--> words of that thinking into a single, structured, machine-readable dataset.
 
 Two reasons this matters:
 
@@ -41,9 +66,9 @@ Two reasons this matters:
 
 **A base layer for new work.** The archive is structured for reuse. Some possibilities:
 
-- Identify convergent futures: what do 41 independent worldbuilding scenarios keep arriving at?
+- Identify convergent futures: what do <!--count:worlds-->41<!--/count--> independent worldbuilding scenarios keep arriving at?
 - Extract hyper-entities — technologies and institutions that don't fully exist yet but are already attracting funding, talent, and attention, like chemputing or immune-computer interfaces (a concept from Michael Nielsen). We did this as a [worked example](examples/hyper-entities/).
-- Map where 65 experts agree and disagree on which technologies will matter most
+- Map where <!--count:podcasts-->65<!--/count--> podcast guests agree and disagree on which technologies will matter most
 - Build foresight or scenario-planning tools grounded in real expert thinking
 - Build knowledge graphs of the ideas, people, and connections across conversations
 
