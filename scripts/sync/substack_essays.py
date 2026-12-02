@@ -40,13 +40,17 @@ def labels(post):
 
 
 def archive():
-    posts, offset = [], 0
+    """All posts, newest first. The API pages with a cursor (max 25 per page)."""
+    posts, cursor = [], None
     while True:
-        page = get(f"{PUB}/api/v1/archive", params={"sort": "new", "offset": offset, "limit": 50}).json()
-        if not page:
+        params = {"sort": "new", "limit": 25}
+        if cursor:
+            params["cursor"] = cursor
+        page = get(f"{PUB}/api/v1/archive", params=params).json()
+        posts.extend(page.get("posts") or [])
+        cursor = page.get("nextCursor")
+        if not cursor:
             return posts
-        posts.extend(page)
-        offset += len(page)
 
 
 def sync(index):
