@@ -1,7 +1,8 @@
-"""Regenerate the README counts and llms.txt from what's in data/."""
+"""Regenerate the README counts, the README's last-checked date and llms.txt."""
 
 import json
 import re
+from datetime import datetime, timezone
 from urllib.parse import quote
 
 from common import DATA, ROOT, rel
@@ -49,6 +50,15 @@ def update_readme(c):
             f"<!--count:{key}-->{value}<!--/count-->",
             text,
         )
+    # Updated on every run, so the weekly sync always commits something. That
+    # shows readers the archive is current and keeps GitHub from pausing the
+    # schedule after 60 days without commits.
+    today = datetime.now(timezone.utc).date().isoformat()
+    text = re.sub(
+        r"<!--last-checked-->.*?<!--/last-checked-->",
+        f"<!--last-checked-->{today}<!--/last-checked-->",
+        text,
+    )
     path.write_text(text, encoding="utf-8")
 
 

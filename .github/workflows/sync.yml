@@ -6,7 +6,8 @@ on:
   workflow_dispatch:         # "Run workflow" button on the Actions tab
 
 permissions:
-  contents: write
+  contents: write   # commit the synced content
+  issues: write     # open/close the "sync-failure" issue
 
 concurrency:
   group: archive-sync
@@ -62,3 +63,46 @@ jobs:
             cat sync_failures.txt
             exit 1
           fi
+
+      # Anyone who watches this repo's issues gets these by email
+      # (Watch -> Custom -> Issues on the repo page).
+      - name: Open or update the failure issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          body="$RUNNER_TEMP/issue_body.md"
+          {
+            echo "The weekly archive sync failed on $(date -u +%F)."
+            echo
+            if [ -s sync_failures.txt ]; then
+              echo "Sources that failed:"
+              echo
+              echo '```'
+              cat sync_failures.txt
+              echo '```'
+            else
+              echo "A step outside the content sync failed; the run log has the details."
+            fi
+            echo
+            echo "Run log: $RUN_URL"
+          } > "$body"
+          number=$(gh issue list --state open --label sync-failure --json number --jq '.[0].number // empty' || true)
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body-file "$body"
+          else
+            gh label create sync-failure --color B60205 --description "The weekly archive sync failed" --force
+            gh issue create --title "Weekly archive sync failed" --label sync-failure --body-file "$body"
+          fi
+
+      - name: Close the failure issue after a successful run
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          for number in $(gh issue list --state open --label sync-failure --json number --jq '.[].number' || true); do
+            gh issue close "$number" --comment "The sync succeeded on $(date -u +%F), so this is resolved." || true
+          done

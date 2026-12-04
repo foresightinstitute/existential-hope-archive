@@ -1,6 +1,6 @@
 # Existential Hope Archive
 
-How could emerging technology go well? <!--count:words-->790,000<!--/count--> words of expert thinking on positive futures: podcast transcripts, essays, worldbuilding scenarios, and research reports from the Foresight Institute's Existential Hope program. Structured for reuse, and updated automatically every week.
+How could emerging technology go well? <!--count:words-->790,000<!--/count--> words of expert thinking on positive futures: podcast transcripts, essays, worldbuilding scenarios, and research reports from the Foresight Institute's Existential Hope program. Structured for reuse, and updated automatically every week (last checked for new content: <!--last-checked-->2026-12-02<!--/last-checked-->).
 
 ## What is Existential Hope?
 
@@ -47,12 +47,14 @@ description: "One-paragraph episode description"
 
 ## How it stays up to date
 
-A GitHub Action ([`.github/workflows/sync.yml`](.github/workflows/sync.yml)) runs every Monday and commits any changes:
+A GitHub Action ([`.github/workflows/sync.yml`](.github/workflows/sync.yml)) runs every Monday and commits the results:
 
 - **Podcasts:** re-pulls every published episode's transcript and description from the existentialhope.com Webflow CMS (read-only API token stored as the `WEBFLOW_API_TOKEN` repo secret). Episodes without a transcript yet are picked up on a later run.
 - **Essays:** adds new posts from the Existential Hope Substack that are tagged "Existential Hope in Practice".
 - **World Gallery:** adds new worlds from worlds.existentialhope.com via the WordPress API.
 - Counts in this README and `llms.txt` are regenerated on each run.
+- The "last checked" date at the top of this README is updated on every run, so there is a commit every week even when nothing new was published. This also stops GitHub from pausing the schedule, which it does after 60 days without commits.
+- If a run fails, it opens an issue labelled `sync-failure` with the error and a link to the run log (or comments on the one already open). The issue closes itself after the next successful run. To get these by email, click **Watch → Custom → Issues** at the top of this repo's page.
 
 To run it immediately, open the Actions tab, pick "Weekly archive sync" and click "Run workflow". The scripts live in [`scripts/sync/`](scripts/sync/).
 

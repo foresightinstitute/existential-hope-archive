@@ -39,7 +39,7 @@ def main(selected):
 
     build_index.build()
 
-    (ROOT / "sync_summary.txt").write_text(", ".join(summary) or "updates", encoding="utf-8")
+    (ROOT / "sync_summary.txt").write_text(", ".join(summary) or "no new content", encoding="utf-8")
     failure_file = ROOT / "sync_failures.txt"
     if failures:
         failure_file.write_text("\n".join(failures) + "\n", encoding="utf-8")
