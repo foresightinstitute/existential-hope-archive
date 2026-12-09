@@ -13,7 +13,7 @@ Most serious thinking about technology's future focuses on what could go wrong. 
 | [Podcasts](https://www.existentialhope.com/podcasts) | <!--count:podcasts-->96<!--/count--> | Full transcripts of the Existential Hope podcast. Conversations with researchers, builders, and thinkers on AI, biotech, governance, longevity, space, and more. |
 | [Existential Hope in Practice](https://theexistentialhope.substack.com) | <!--count:essays-->12<!--/count--> | Essays from the Existential Hope Substack on putting existential hope into practice |
 | [World Gallery](https://worlds.existentialhope.com) | <!--count:worlds-->135<!--/count--> | Speculative scenarios for 2035: structured worldbuilding exercises covering technology, institutions, crises overcome, and transformed sectors |
-| [AI Pathways](https://www.existentialhope.com/ai-pathways) | <!--count:ai-pathways-->2<!--/count--> | Scenario planning reports: d/acc (decentralized, democratic, defensive, differential acceleration) and Tool AI pathways |
+| [AI Pathways](https://ai-pathways.existentialhope.com/) | <!--count:ai-pathways-->2<!--/count--> | Scenario planning reports: d/acc (decentralized, democratic, defensive, differential acceleration) and Tool AI pathways |
 | X-Hope | <!--count:x-hope-->1<!--/count--> | Report from the Transformative AI Institution Design Hackathon (Feb 2024, SF) |
 
 Total: ~<!--count:words-->790,000<!--/count--> words of curated content on technology futures.
