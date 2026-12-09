@@ -3,7 +3,7 @@ name: Weekly archive sync
 on:
   schedule:
     - cron: "17 6 * * 1"   # every Monday at 06:17 UTC
-    - cron: "23 18 9 12 *" # TEMPORARY one-off test (9 Dec, 18:23 UTC) to confirm schedules fire; remove after
+    - cron: "7 20 9 12 *"  # TEMPORARY one-off test (9 Dec, 20:07 UTC) to confirm schedules fire; remove after
   workflow_dispatch:         # "Run workflow" button on the Actions tab
 
 permissions:
