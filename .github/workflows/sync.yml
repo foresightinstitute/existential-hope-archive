@@ -1,9 +1,13 @@
 name: Weekly archive sync
 
+# GitHub's own schedule has never fired for this repo, so a cron-job.org job
+# starts the run every Monday at 07:00 Rome time through the
+# workflow_dispatch API. The cron line stays as a backup; a second run on the
+# same day finds nothing new.
 on:
   schedule:
     - cron: "17 6 * * 1"   # every Monday at 06:17 UTC
-  workflow_dispatch:         # "Run workflow" button on the Actions tab
+  workflow_dispatch:         # "Run workflow" button on the Actions tab, and cron-job.org
 
 permissions:
   contents: write   # commit the synced content
@@ -39,8 +43,9 @@ jobs:
           # WEBFLOW_TRANSCRIPT_FIELD: transcript
           # WEBFLOW_DESCRIPTION_FIELD: description
           # WEBFLOW_DATE_FIELD: date
-          # SUBSTACK_LABEL: Existential Hope in Practice
-        run: python scripts/sync/run.py
+        # Essays aren't synced here: Substack blocks GitHub's servers, so a weekly
+        # scheduled task on a team computer runs scripts/sync/essays_local.py.
+        run: python scripts/sync/run.py podcasts worlds
 
       - name: Commit changes
         if: always()

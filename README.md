@@ -47,10 +47,10 @@ description: "One-paragraph episode description"
 
 ## How it stays up to date
 
-A GitHub Action ([`.github/workflows/sync.yml`](.github/workflows/sync.yml)) runs every Monday and commits the results:
+A GitHub Action ([`.github/workflows/sync.yml`](.github/workflows/sync.yml)) runs every Monday and commits the results. A [cron-job.org](https://cron-job.org) job starts it through GitHub's API, because GitHub's built-in schedule doesn't fire for this repo.
 
 - **Podcasts:** re-pulls every published episode's transcript and description from the existentialhope.com Webflow CMS (read-only API token stored as the `WEBFLOW_API_TOKEN` repo secret). Episodes without a transcript yet are picked up on a later run.
-- **Essays:** adds new posts from the Existential Hope Substack that are tagged "Existential Hope in Practice".
+- **Essays:** new posts in the Existential Hope Substack's "Existential Hope in Practice" section are added by [`essays_local.py`](scripts/sync/essays_local.py), which a weekly scheduled task runs from a team member's computer, because Substack blocks requests from GitHub's servers. The next GitHub run then updates the counts.
 - **World Gallery:** adds new worlds from worlds.existentialhope.com via the WordPress API.
 - Counts in this README and `llms.txt` are regenerated on each run.
 - The "last checked" date at the top of this README is updated on every run, so there is a commit every week even when nothing new was published. This also stops GitHub from pausing the schedule, which it does after 60 days without commits.
