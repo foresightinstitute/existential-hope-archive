@@ -94,7 +94,7 @@ Tips for agents: clone the repo and use exact-text search (grep) for quotes. Pod
 - [Worldbuilding special: 3rd place | FloraTech](https://raw.githubusercontent.com/foresightinstitute/existential-hope-archive/main/data/podcasts/Worldbuilding%20special%3A%203rd%20place%20%7C%20FloraTech.md): 2026-03-17
 - [Zoë Brammer & Ankur Vora | How a board game helps Google DeepMind plan for AI in science](https://raw.githubusercontent.com/foresightinstitute/existential-hope-archive/main/data/podcasts/Zo%C3%AB%20Brammer%20%26%20Ankur%20Vora%20%7C%20How%20a%20board%20game%20helps%20Google%20DeepMind%20plan%20for%20AI%20in%20science.md): 2026-09-30
 
-## Existential Hope in Practice essays (12)
+## Existential Hope in Practice essays (13)
 
 - [Becoming the gardeners of the galaxy: growing the tree of life into a forest](https://raw.githubusercontent.com/foresightinstitute/existential-hope-archive/main/data/essays/Becoming%20the%20gardeners%20of%20the%20galaxy%20growing%20the%20tree%20of%20life%20into%20a%20forest.md): 2026-07-01 — Existential Hope in Practice
 - [Eight billion wishmakers](https://raw.githubusercontent.com/foresightinstitute/existential-hope-archive/main/data/essays/Eight%20billion%20wishmakers.md): 2026-11-25 — Existential Hope in Practice
@@ -105,6 +105,7 @@ Tips for agents: clone the repo and use exact-text search (grep) for quotes. Pod
 - [The most powerful computer in the universe has never had a blueprint. We are making one now.](https://raw.githubusercontent.com/foresightinstitute/existential-hope-archive/main/data/essays/The%20most%20powerful%20computer%20in%20the%20universe%20has%20never%20had%20a%20blueprint.%20We%20are%20making%20one%20now.md): 2026-11-04 — Existential Hope in Practice
 - [The new science and the future of fertility](https://raw.githubusercontent.com/foresightinstitute/existential-hope-archive/main/data/essays/The%20new%20science%20and%20the%20future%20of%20fertility.md): 2026-05-07 — Existential Hope in Practice
 - [The optimism gap that's shaping AI policy](https://raw.githubusercontent.com/foresightinstitute/existential-hope-archive/main/data/essays/The%20optimism%20gap%20that%27s%20shaping%20AI%20policy.md): 2026-03-25 — Introducing the "Existential Hope in Practice" essay series
+- [What time is it on the moon?](https://raw.githubusercontent.com/foresightinstitute/existential-hope-archive/main/data/essays/What%20time%20is%20it%20on%20the%20moon.md): 2026-12-09 — Existential Hope in Practice
 - [What’s the best technology that doesn’t exist yet?](https://raw.githubusercontent.com/foresightinstitute/existential-hope-archive/main/data/essays/What%E2%80%99s%20the%20best%20technology%20that%20doesn%E2%80%99t%20exist%20yet.md): 2026-04-13 — We analyzed 100+ conversations and essays on positive futures to find out
 - [When aging becomes optional](https://raw.githubusercontent.com/foresightinstitute/existential-hope-archive/main/data/essays/When%20aging%20becomes%20optional.md): 2026-05-20 — Existential Hope in Practice
 - [When chronic disease becomes curable](https://raw.githubusercontent.com/foresightinstitute/existential-hope-archive/main/data/essays/When%20chronic%20disease%20becomes%20curable.md): 2026-04-24 — Existential Hope in Practice
