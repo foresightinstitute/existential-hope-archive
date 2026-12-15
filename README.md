@@ -1,6 +1,6 @@
 # Existential Hope Archive
 
-How could emerging technology go well? <!--count:words-->740,000<!--/count--> words of expert thinking on positive futures: podcast transcripts, essays, worldbuilding scenarios, and research reports from the Foresight Institute's Existential Hope program. Structured for reuse, and updated automatically every week (last checked for new content: <!--last-checked-->2026-12-14<!--/last-checked-->).
+How could emerging technology go well? <!--count:words-->740,000<!--/count--> words of expert thinking on positive futures: podcast transcripts, essays, worldbuilding scenarios, and research reports from the Foresight Institute's Existential Hope program. Structured for reuse, and updated automatically every week (last checked for new content: <!--last-checked-->2026-12-15<!--/last-checked-->).
 
 ## What is Existential Hope?
 
